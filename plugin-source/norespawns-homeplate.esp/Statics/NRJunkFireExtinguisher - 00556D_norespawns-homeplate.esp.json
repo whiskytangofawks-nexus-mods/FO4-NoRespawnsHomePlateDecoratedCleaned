@@ -1,0 +1,21 @@
+{
+  "FormKey": "00556D:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkFireExtinguisher",
+  "ObjectBounds": {
+    "First": "-10, -6, 0",
+    "Second": "7, 6, 50"
+  },
+  "Model": {
+    "File": "SetDressing\\Building\\FireExtinguisher\\FireExtinguisher01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fire Extinguisher"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

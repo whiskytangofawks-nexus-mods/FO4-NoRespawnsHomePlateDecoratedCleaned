@@ -1,0 +1,21 @@
+{
+  "FormKey": "006F52:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkMop",
+  "ObjectBounds": {
+    "First": "-6, -35, -38",
+    "Second": "9, 34, 33"
+  },
+  "Model": {
+    "File": "Props\\Mop01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mop"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

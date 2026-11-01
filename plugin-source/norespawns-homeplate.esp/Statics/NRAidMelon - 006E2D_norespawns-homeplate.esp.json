@@ -1,0 +1,21 @@
+{
+  "FormKey": "006E2D:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRAidMelon",
+  "ObjectBounds": {
+    "First": "-14, -15, -2",
+    "Second": "17, 15, 34"
+  },
+  "Model": {
+    "File": "Landscape\\Plants\\Ingredients\\Melon.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Melon"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

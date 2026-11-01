@@ -1,0 +1,21 @@
+{
+  "FormKey": "00558C:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkPaintYellow",
+  "ObjectBounds": {
+    "First": "-10, -11, 0",
+    "Second": "8, 11, 19"
+  },
+  "Model": {
+    "File": "Props\\Paint\\PaintBucket_Yellow.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Paint Yellow"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

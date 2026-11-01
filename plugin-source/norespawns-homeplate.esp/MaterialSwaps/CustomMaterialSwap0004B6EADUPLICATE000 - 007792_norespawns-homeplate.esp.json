@@ -1,0 +1,18 @@
+{
+  "FormKey": "007792:norespawns-homeplate.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 10788,
+  "EditorID": "CustomMaterialSwap0004B6EADUPLICATE000",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\FirstAidKit\\FirstAidKitWhitePrewar.BGSM",
+      "ReplacementMaterial": "SetDressing\\FirstAidKit\\FirstAidKitWhite.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "FormKey": "006F2D:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkTerminal",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "DefaultShowMessageOnActivateRef",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptIntProperty",
+            "Name": "Button0StageToSet",
+            "Data": 10
+          },
+          {
+            "MutagenObjectType": "ScriptIntProperty",
+            "Name": "StageToCheck",
+            "Data": 100
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MessageToShow",
+            "Object": "072317:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-20, -24, 56",
+    "Second": "20, 19, 93"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "My Terminal"
+  },
+  "Model": {
+    "File": "SetDressing\\Office\\TerminalOn.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "Flags": []
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "006E37:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkBasket",
+  "ObjectBounds": {
+    "First": "-19, -8, 0",
+    "Second": "17, 14, 15"
+  },
+  "Model": {
+    "File": "Props\\BucketsAndBaskets\\ShoppingBasket.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Basket"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

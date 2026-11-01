@@ -1,0 +1,21 @@
+{
+  "FormKey": "006603:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NR_ScrapLead",
+  "ObjectBounds": {
+    "First": "-3, -13, 0",
+    "Second": "3, 13, 4"
+  },
+  "Model": {
+    "File": "Props\\Component\\Component_Lead.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Lead"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

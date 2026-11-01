@@ -1,0 +1,33 @@
+{
+  "FormKey": "006F4C:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRRadioDiamondCityReceiverOff",
+  "ObjectBounds": {
+    "First": "-40, -27, 0",
+    "Second": "40, 27, 83"
+  },
+  "PreviewTransform": "1A7270:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Speaker"
+  },
+  "Model": {
+    "File": "SetDressing\\AudioEquipment\\Speaker01.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "248DAD:Fallout4.esm"
+  },
+  "Properties": [
+    {
+      "ActorValue": "00033F:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "MarkerColor": "#00CC4C33",
+  "Flags": [
+    "IsARadio"
+  ],
+  "RadioReceiver": {
+    "Frequency": 98.0,
+    "Volume": 1.0
+  }
+}

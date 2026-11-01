@@ -1,0 +1,21 @@
+{
+  "FormKey": "005553:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkBattery",
+  "ObjectBounds": {
+    "First": "-11, -11, 0",
+    "Second": "11, 11, 24"
+  },
+  "Model": {
+    "File": "Props\\MakeshiftBattery\\MakeshiftBattery01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Makeshift Battery"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

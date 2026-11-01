@@ -1,0 +1,21 @@
+{
+  "FormKey": "006EC7:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkbBobbleheadMelee",
+  "ObjectBounds": {
+    "First": "-2, -7, 0",
+    "Second": "3, 5, 16"
+  },
+  "Model": {
+    "File": "SetDressing\\Bobbleheads\\Melee.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Melee"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

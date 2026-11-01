@@ -1,0 +1,26 @@
+{
+  "FormKey": "00778C:norespawns-homeplate.esp",
+  "VersionControl": 10788,
+  "EditorID": "NRContainerLoot_DuffleBag",
+  "ObjectBounds": {
+    "First": "-48, -14, -1",
+    "Second": "47, 14, 30"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Duffle Bag"
+  },
+  "Model": {
+    "File": "SetDressing\\DuffleBag\\DuffleBag.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "OpenSound": "03C602:Fallout4.esm",
+  "CloseSound": "03C603:Fallout4.esm",
+  "TakeAllSound": "03C604:Fallout4.esm"
+}

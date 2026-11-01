@@ -1,0 +1,21 @@
+{
+  "FormKey": "005563:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkCoffeeCup",
+  "ObjectBounds": {
+    "First": "-3, -3, 0",
+    "Second": "3, 5, 7"
+  },
+  "Model": {
+    "File": "SetDressing\\Kitchen\\PrewarCoffeeCup01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Coffee Cup"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

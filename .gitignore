@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/assets/
+!/assets/**
+!/NoRespawns\ -\ Home\ Plate\ Decorated\ (cleaned).manifest.json

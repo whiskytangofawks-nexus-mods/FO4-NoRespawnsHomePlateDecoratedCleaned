@@ -1,0 +1,18 @@
+{
+  "FormKey": "0065F9:norespawns-homeplate.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 10787,
+  "EditorID": "CustomMaterialSwap010065F4",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\Components\\ComponentAsbestos.BGSM",
+      "ReplacementMaterial": "PROPS\\Components\\ComponentSprings.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

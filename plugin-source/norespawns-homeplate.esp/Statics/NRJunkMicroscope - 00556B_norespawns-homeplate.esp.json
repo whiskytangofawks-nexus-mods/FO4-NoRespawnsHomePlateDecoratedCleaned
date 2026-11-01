@@ -1,0 +1,21 @@
+{
+  "FormKey": "00556B:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkMicroscope",
+  "ObjectBounds": {
+    "First": "-17, -9, 0",
+    "Second": "15, 9, 36"
+  },
+  "Model": {
+    "File": "Props\\Lab\\AnimMicroscope.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Microscope"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,25 @@
+{
+  "FormKey": "007791:norespawns-homeplate.esp",
+  "VersionControl": 10788,
+  "EditorID": "NRContainerLoot_Prewar_Medkit_Wall",
+  "ObjectBounds": {
+    "First": "-17, 0, -29",
+    "Second": "18, 16, 3"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "First Aid"
+  },
+  "Model": {
+    "File": "SetDressing\\FirstAidHanging\\FirstAidKitHangingWhite.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "007793:norespawns-homeplate.esp"
+  },
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "TakeAllSound": "089E3B:Fallout4.esm"
+}

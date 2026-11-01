@@ -1,0 +1,22 @@
+{
+  "FormKey": "0065FE:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NR_ScrapScrews",
+  "ObjectBounds": {
+    "First": "-2, -2, 0",
+    "Second": "2, 2, 6"
+  },
+  "Model": {
+    "File": "Props\\Component\\Component_Asbestos.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "0065FF:norespawns-homeplate.esp"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Screws"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

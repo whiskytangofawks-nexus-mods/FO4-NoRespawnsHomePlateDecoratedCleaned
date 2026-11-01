@@ -1,0 +1,21 @@
+{
+  "FormKey": "00555D:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkGlobe",
+  "ObjectBounds": {
+    "First": "-8, -13, 0",
+    "Second": "13, 11, 30"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_Globe_01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Globe"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

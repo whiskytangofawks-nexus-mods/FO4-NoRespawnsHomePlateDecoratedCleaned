@@ -1,0 +1,21 @@
+{
+  "FormKey": "0065D4:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRAmmoBaseballGrenade",
+  "ObjectBounds": {
+    "First": "-3, -3, -3",
+    "Second": "3, 4, 3"
+  },
+  "Model": {
+    "File": "Weapons\\Grenade\\BaseballGrenade.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Baseball Grenade"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

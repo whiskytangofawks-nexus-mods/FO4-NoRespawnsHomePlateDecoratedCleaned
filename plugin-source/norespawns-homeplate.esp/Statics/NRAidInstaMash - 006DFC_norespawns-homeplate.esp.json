@@ -1,0 +1,21 @@
+{
+  "FormKey": "006DFC:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRAidInstaMash",
+  "ObjectBounds": {
+    "First": "-4, -7, 0",
+    "Second": "4, 7, 9"
+  },
+  "Model": {
+    "File": "SetDressing\\FoodAndFoodWare\\InstaMash_Clean.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "InstaMash"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

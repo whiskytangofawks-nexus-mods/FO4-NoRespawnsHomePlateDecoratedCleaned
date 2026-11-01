@@ -1,0 +1,18 @@
+{
+  "FormKey": "006E50:norespawns-homeplate.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 10787,
+  "EditorID": "CustomMaterialSwap01006E4F",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\FoodAndFoodWare\\Glassbowl.BGSM",
+      "ReplacementMaterial": "SetDressing\\FoodAndFoodWare\\NoodleBowl02Plastic.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

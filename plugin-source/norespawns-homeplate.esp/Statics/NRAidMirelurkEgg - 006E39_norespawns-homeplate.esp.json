@@ -1,0 +1,21 @@
+{
+  "FormKey": "006E39:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRAidMirelurkEgg",
+  "ObjectBounds": {
+    "First": "-13, -13, -18",
+    "Second": "13, 13, 18"
+  },
+  "Model": {
+    "File": "Props\\MirelurkEggs\\MirelurkEggSingle01_ING.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mirelurk Egg"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "005576:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRAidRedAle",
+  "ObjectBounds": {
+    "First": "-2, -2, 0",
+    "Second": "2, 2, 20"
+  },
+  "Model": {
+    "File": "SetDressing\\Kitchen\\BeerBottleGwinRedAle01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Red Ale"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

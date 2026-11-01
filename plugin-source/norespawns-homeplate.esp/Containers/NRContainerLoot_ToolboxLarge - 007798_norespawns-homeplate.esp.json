@@ -1,0 +1,22 @@
+{
+  "FormKey": "007798:norespawns-homeplate.esp",
+  "VersionControl": 10788,
+  "EditorID": "NRContainerLoot_ToolboxLarge",
+  "ObjectBounds": {
+    "First": "-17, -26, 0",
+    "Second": "13, 25, 34"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Large Toolbox"
+  },
+  "Model": {
+    "File": "SetDressing\\Toolbox\\Toolbox_Large.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "OpenSound": "1B0652:Fallout4.esm",
+  "CloseSound": "1B0653:Fallout4.esm"
+}

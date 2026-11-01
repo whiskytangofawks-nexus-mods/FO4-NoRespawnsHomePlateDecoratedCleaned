@@ -1,0 +1,21 @@
+{
+  "FormKey": "005592:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkEnamelBucket",
+  "ObjectBounds": {
+    "First": "-16, -19, 0",
+    "Second": "16, 14, 26"
+  },
+  "Model": {
+    "File": "Props\\BucketsAndBaskets\\EnamelBucket.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Enamel Bucket"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

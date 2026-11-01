@@ -1,0 +1,21 @@
+{
+  "FormKey": "00554A:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "JRJunkPumpkin",
+  "ObjectBounds": {
+    "First": "-13, -13, 0",
+    "Second": "13, 22, 18"
+  },
+  "Model": {
+    "File": "Props\\Halloween\\PlasticPumpkin.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Pumpkin"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

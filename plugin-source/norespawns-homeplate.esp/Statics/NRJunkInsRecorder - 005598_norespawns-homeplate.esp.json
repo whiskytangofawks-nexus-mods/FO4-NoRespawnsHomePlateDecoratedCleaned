@@ -1,0 +1,21 @@
+{
+  "FormKey": "005598:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkInsRecorder",
+  "ObjectBounds": {
+    "First": "-13, -5, 0",
+    "Second": "14, 5, 16"
+  },
+  "Model": {
+    "File": "Props\\Institute\\Institute_Recorder.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Institue Recorder"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

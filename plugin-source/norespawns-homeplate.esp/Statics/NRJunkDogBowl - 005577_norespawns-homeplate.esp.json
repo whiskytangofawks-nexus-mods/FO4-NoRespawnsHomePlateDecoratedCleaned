@@ -1,0 +1,21 @@
+{
+  "FormKey": "005577:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkDogBowl",
+  "ObjectBounds": {
+    "First": "-22, -11, 0",
+    "Second": "22, 11, 7"
+  },
+  "Model": {
+    "File": "Props\\DogBowl.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Dog Bowl"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "005582:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkPillow",
+  "ObjectBounds": {
+    "First": "-21, -13, 0",
+    "Second": "21, 13, 11"
+  },
+  "Model": {
+    "File": "Props\\Pillow01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Pillow"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

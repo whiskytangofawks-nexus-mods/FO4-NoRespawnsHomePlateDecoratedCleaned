@@ -1,0 +1,21 @@
+{
+  "FormKey": "006638:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkMannequinMale",
+  "ObjectBounds": {
+    "First": "-28, -13, -2",
+    "Second": "18, 26, 125"
+  },
+  "Model": {
+    "File": "SetDressing\\Mannequin\\MaleMannequinBurnt01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mannequin Male"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

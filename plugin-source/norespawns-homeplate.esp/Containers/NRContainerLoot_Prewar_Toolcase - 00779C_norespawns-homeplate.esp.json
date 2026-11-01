@@ -1,0 +1,26 @@
+{
+  "FormKey": "00779C:norespawns-homeplate.esp",
+  "VersionControl": 10788,
+  "EditorID": "NRContainerLoot_Prewar_Toolcase",
+  "ObjectBounds": {
+    "First": "-20, -19, 0",
+    "Second": "16, 19, 8"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tool Case"
+  },
+  "Model": {
+    "File": "SetDressing\\ToolCase\\ToolCase.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "OpenSound": "044090:Fallout4.esm",
+  "CloseSound": "04408F:Fallout4.esm",
+  "TakeAllSound": "044091:Fallout4.esm"
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "005575:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRAidRum",
+  "ObjectBounds": {
+    "First": "-3, -3, 0",
+    "Second": "3, 3, 25"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouseClutterClean\\Bottles\\BottleRum01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Rum"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

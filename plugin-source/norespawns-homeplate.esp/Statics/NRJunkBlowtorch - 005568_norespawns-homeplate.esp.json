@@ -1,0 +1,21 @@
+{
+  "FormKey": "005568:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkBlowtorch",
+  "ObjectBounds": {
+    "First": "-6, -13, 0",
+    "Second": "7, 13, 27"
+  },
+  "Model": {
+    "File": "Props\\BlowTorch.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Blowtorch"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

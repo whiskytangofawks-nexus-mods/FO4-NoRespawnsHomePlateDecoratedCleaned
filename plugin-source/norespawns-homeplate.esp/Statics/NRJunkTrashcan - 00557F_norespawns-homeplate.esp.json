@@ -1,0 +1,21 @@
+{
+  "FormKey": "00557F:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkTrashcan",
+  "ObjectBounds": {
+    "First": "-20, -20, 0",
+    "Second": "20, 20, 44"
+  },
+  "Model": {
+    "File": "SetDressing\\Building\\TrashcanMetalOffice01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Trashcan"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

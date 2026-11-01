@@ -1,0 +1,21 @@
+{
+  "FormKey": "006DE4:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRAidSugarBombs",
+  "ObjectBounds": {
+    "First": "-2, -8, 0",
+    "Second": "2, 8, 22"
+  },
+  "Model": {
+    "File": "SetDressing\\FoodAndFoodWare\\SugarBomb_Clean.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Sugar Bombs"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

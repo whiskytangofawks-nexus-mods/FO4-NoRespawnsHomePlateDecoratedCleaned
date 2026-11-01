@@ -1,0 +1,21 @@
+{
+  "FormKey": "006E6F:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkVaultTechVan",
+  "ObjectBounds": {
+    "First": "-228, -104, 0",
+    "Second": "211, 105, 197"
+  },
+  "Model": {
+    "File": "Vehicles\\Automotive\\VaultTecVan_PreWar_01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vault Tech Van"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

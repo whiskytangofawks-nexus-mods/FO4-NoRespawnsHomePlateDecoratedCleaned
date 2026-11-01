@@ -1,0 +1,30 @@
+{
+  "FormKey": "007788:norespawns-homeplate.esp",
+  "MajorRecordFlagsRaw": 134217728,
+  "VersionControl": 10788,
+  "EditorID": "NRContainerOfficeDesk01_Steel_Vault",
+  "Fallout4MajorRecordFlags": [
+    "0x8000000"
+  ],
+  "ObjectBounds": {
+    "First": "-66, -33, 0",
+    "Second": "66, 34, 56"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Desk"
+  },
+  "Model": {
+    "File": "SetDressing\\Office\\OfficeDesk01.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "0AE534:Fallout4.esm"
+  },
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "OpenSound": "0B9A81:Fallout4.esm",
+  "CloseSound": "0B9A82:Fallout4.esm",
+  "MajorFlags": [
+    "NavMeshGenerationBoundingBox"
+  ]
+}

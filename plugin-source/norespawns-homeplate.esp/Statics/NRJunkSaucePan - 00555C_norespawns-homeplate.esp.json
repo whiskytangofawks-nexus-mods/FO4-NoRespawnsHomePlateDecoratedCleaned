@@ -1,0 +1,21 @@
+{
+  "FormKey": "00555C:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkSaucePan",
+  "ObjectBounds": {
+    "First": "-117, -28, -117",
+    "Second": "117, 28, 117"
+  },
+  "Model": {
+    "File": "PlayerHouse_Ruin_PotsSauceSmall01",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Sauce Pan"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

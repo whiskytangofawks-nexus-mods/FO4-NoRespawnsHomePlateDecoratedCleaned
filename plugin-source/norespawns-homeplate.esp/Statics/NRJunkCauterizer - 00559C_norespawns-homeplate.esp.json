@@ -1,0 +1,21 @@
+{
+  "FormKey": "00559C:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkCauterizer",
+  "ObjectBounds": {
+    "First": "-2, -7, -2",
+    "Second": "2, 9, 3"
+  },
+  "Model": {
+    "File": "Props\\Institute\\Institute_Cauterizer01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cauterizer"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

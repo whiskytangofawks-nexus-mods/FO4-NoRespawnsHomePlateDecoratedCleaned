@@ -1,0 +1,28 @@
+{
+  "FormKey": "0077A5:norespawns-homeplate.esp",
+  "VersionControl": 10788,
+  "EditorID": "NRContainerPrewar_Cabinet_Garage_01",
+  "ObjectBounds": {
+    "First": "-94, -28, 0",
+    "Second": "94, 35, 57"
+  },
+  "PreviewTransform": "01AD20:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cabinet"
+  },
+  "Model": {
+    "File": "SetDressing\\Garage\\CabinetGarage01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "Keywords": [
+    "0A7299:Fallout4.esm",
+    "249FC6:Fallout4.esm"
+  ],
+  "OpenSound": "019589:Fallout4.esm",
+  "CloseSound": "01958A:Fallout4.esm",
+  "TakeAllSound": "093F14:Fallout4.esm"
+}

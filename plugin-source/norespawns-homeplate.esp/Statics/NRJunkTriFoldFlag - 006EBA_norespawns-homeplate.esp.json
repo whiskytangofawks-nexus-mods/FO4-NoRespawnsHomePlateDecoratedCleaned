@@ -1,0 +1,21 @@
+{
+  "FormKey": "006EBA:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkTriFoldFlag",
+  "ObjectBounds": {
+    "First": "-19, 0, -12",
+    "Second": "19, 6, 12"
+  },
+  "Model": {
+    "File": "Props\\TriFoldFlag_PreWar.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tri Fold Flag"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

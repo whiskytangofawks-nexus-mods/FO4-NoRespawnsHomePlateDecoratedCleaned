@@ -1,0 +1,21 @@
+{
+  "FormKey": "006DF5:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRAidMacNCheese",
+  "ObjectBounds": {
+    "First": "-1, -5, 0",
+    "Second": "1, 5, 16"
+  },
+  "Model": {
+    "File": "SetDressing\\FoodAndFoodWare\\BlamcoMacAndCheese_Clean.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mac N Cheese"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

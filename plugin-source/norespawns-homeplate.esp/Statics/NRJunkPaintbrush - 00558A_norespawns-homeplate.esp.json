@@ -1,0 +1,20 @@
+{
+  "FormKey": "00558A:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkPaintbrush",
+  "ObjectBounds": {
+    "First": "-5, -9, 0",
+    "Second": "4, 14, 2"
+  },
+  "Model": {
+    "File": "Props\\Paint\\Paintbrush.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Paintbrush"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

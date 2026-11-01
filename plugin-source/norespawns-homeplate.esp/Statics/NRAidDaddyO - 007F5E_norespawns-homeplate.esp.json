@@ -1,0 +1,21 @@
+{
+  "FormKey": "007F5E:norespawns-homeplate.esp",
+  "VersionControl": 10788,
+  "EditorID": "NRAidDaddyO",
+  "ObjectBounds": {
+    "First": "-2, -11, 0",
+    "Second": "2, 9, 2"
+  },
+  "Model": {
+    "File": "Props\\DaddyO01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "DaddyO"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

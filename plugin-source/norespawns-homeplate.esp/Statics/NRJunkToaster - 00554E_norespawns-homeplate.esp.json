@@ -1,0 +1,21 @@
+{
+  "FormKey": "00554E:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkToaster",
+  "ObjectBounds": {
+    "First": "-5, -10, 0",
+    "Second": "5, 10, 16"
+  },
+  "Model": {
+    "File": "Props\\PreWar_Toaster.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Toaster"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

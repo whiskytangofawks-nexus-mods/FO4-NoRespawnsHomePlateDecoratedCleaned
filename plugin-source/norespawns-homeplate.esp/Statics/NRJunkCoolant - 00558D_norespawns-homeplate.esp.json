@@ -1,0 +1,21 @@
+{
+  "FormKey": "00558D:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkCoolant",
+  "ObjectBounds": {
+    "First": "-8, -3, 0",
+    "Second": "8, 3, 27"
+  },
+  "Model": {
+    "File": "Props\\Antifreeze.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Coolant"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

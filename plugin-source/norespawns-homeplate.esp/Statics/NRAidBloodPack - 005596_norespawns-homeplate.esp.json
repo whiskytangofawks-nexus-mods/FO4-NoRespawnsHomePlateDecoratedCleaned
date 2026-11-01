@@ -1,0 +1,21 @@
+{
+  "FormKey": "005596:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRAidBloodPack",
+  "ObjectBounds": {
+    "First": "-10, -7, 0",
+    "Second": "17, 8, 5"
+  },
+  "Model": {
+    "File": "Props\\BloodPack.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Blood Pack"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

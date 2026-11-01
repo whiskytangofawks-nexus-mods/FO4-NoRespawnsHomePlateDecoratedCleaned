@@ -1,0 +1,83 @@
+{
+  "FormKey": "006F41:norespawns-homeplate.esp",
+  "MajorRecordFlagsRaw": 8212,
+  "VersionControl": 10787,
+  "EditorID": "NRWorkbenchCookingStove",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable",
+    "0x10",
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "WorkbenchScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopItemKeyword",
+            "Object": "054BA6:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-33, -36, 0",
+    "Second": "33, 27, 83"
+  },
+  "PreviewTransform": "23C9BF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cooking Stove"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_KitchenStove01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "102152:Fallout4.esm",
+    "0A56D8:Fallout4.esm",
+    "1865BA:Fallout4.esm",
+    "12F848:Fallout4.esm",
+    "091FD4:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "000337:Fallout4.esm",
+      "Value": 32.0
+    }
+  ],
+  "PNAM": "0x00000000",
+  "Flags": [
+    "HasModel"
+  ],
+  "Items": [],
+  "BenchType": "Alchemy",
+  "MarkerModel": "Markers\\WorkbenchCookingStoveMarker.nif",
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, -60, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "HasContainer",
+    "0x10",
+    "0x2000"
+  ]
+}

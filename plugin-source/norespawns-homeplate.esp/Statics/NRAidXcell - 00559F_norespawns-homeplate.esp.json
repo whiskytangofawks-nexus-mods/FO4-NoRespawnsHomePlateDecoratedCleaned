@@ -1,0 +1,21 @@
+{
+  "FormKey": "00559F:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRAidXcell",
+  "ObjectBounds": {
+    "First": "-5, -3, 0",
+    "Second": "5, 8, 7"
+  },
+  "Model": {
+    "File": "Props\\XCellInhaler01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "X-Cell"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

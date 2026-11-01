@@ -1,0 +1,21 @@
+{
+  "FormKey": "005557:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkBreadBox",
+  "ObjectBounds": {
+    "First": "-19, -12, 0",
+    "Second": "19, 14, 18"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_BreadBox01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Breadbox"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

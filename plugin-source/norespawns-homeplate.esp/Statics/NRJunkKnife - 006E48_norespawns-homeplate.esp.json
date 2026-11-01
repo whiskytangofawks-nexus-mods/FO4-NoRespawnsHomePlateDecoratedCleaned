@@ -1,0 +1,21 @@
+{
+  "FormKey": "006E48:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkKnife",
+  "ObjectBounds": {
+    "First": "-1, -10, 0",
+    "Second": "1, 11, 0"
+  },
+  "Model": {
+    "File": "Props\\PlateSetting\\Knife.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Knife"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

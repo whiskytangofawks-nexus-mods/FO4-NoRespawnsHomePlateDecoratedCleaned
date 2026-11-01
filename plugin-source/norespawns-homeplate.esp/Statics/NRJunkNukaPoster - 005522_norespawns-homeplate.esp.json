@@ -1,0 +1,17 @@
+{
+  "FormKey": "005522:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkNukaPoster",
+  "ObjectBounds": {
+    "First": "-30, 0, -47",
+    "Second": "30, 0, 47"
+  },
+  "Model": {
+    "File": "Setdressing\\Signage\\AdvertsPoster02.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "0763E3:Fallout4.esm"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

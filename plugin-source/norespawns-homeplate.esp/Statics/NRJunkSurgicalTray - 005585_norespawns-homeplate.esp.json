@@ -1,0 +1,21 @@
+{
+  "FormKey": "005585:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkSurgicalTray",
+  "ObjectBounds": {
+    "First": "-11, -14, 0",
+    "Second": "14, 14, 3"
+  },
+  "Model": {
+    "File": "Props\\SurgicalTools\\SurgicalTray.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Surgical Tray"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

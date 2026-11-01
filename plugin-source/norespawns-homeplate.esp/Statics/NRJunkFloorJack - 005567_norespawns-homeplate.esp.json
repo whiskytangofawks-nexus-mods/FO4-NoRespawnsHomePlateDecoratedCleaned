@@ -1,0 +1,21 @@
+{
+  "FormKey": "005567:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkFloorJack",
+  "ObjectBounds": {
+    "First": "-12, -45, 0",
+    "Second": "12, 41, 126"
+  },
+  "Model": {
+    "File": "SetDressing\\Garage\\FloorJackGarage01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Floor Jack"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

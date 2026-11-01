@@ -1,0 +1,21 @@
+{
+  "FormKey": "005545:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkWonderglueL",
+  "ObjectBounds": {
+    "First": "-2, -4, 0",
+    "Second": "2, 4, 17"
+  },
+  "Model": {
+    "File": "Props\\WonderGlueLarge.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Large Wonderglue"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

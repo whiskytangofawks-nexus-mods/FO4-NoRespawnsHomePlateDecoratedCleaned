@@ -1,0 +1,21 @@
+{
+  "FormKey": "006E41:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkPlate",
+  "ObjectBounds": {
+    "First": "-11, -11, 0",
+    "Second": "11, 11, 1"
+  },
+  "Model": {
+    "File": "Props\\PlateSetting\\Plate.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Plate"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

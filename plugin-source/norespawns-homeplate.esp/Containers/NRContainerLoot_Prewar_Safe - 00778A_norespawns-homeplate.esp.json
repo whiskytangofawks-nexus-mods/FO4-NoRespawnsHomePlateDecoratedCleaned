@@ -1,0 +1,27 @@
+{
+  "FormKey": "00778A:norespawns-homeplate.esp",
+  "VersionControl": 10788,
+  "EditorID": "NRContainerLoot_Prewar_Safe",
+  "ObjectBounds": {
+    "First": "-27, -27, 0",
+    "Second": "24, 23, 61"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Safe"
+  },
+  "Model": {
+    "File": "SetDressing\\Safe\\Safe01Container.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "Keywords": [
+    "108B4D:Fallout4.esm",
+    "184462:Fallout4.esm"
+  ],
+  "NativeTerminal": "108B4B:Fallout4.esm",
+  "OpenSound": "026105:Fallout4.esm",
+  "CloseSound": "026106:Fallout4.esm"
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "006E4B:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkSpoon",
+  "ObjectBounds": {
+    "First": "-2, -10, 0",
+    "Second": "2, 10, 1"
+  },
+  "Model": {
+    "File": "Props\\PlateSetting\\Spoon.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Spoon"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "00556A:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkLighter",
+  "ObjectBounds": {
+    "First": "0, -3, 0",
+    "Second": "0, 3, 6"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\Lighter.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Lighter"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,20 @@
+{
+  "FormKey": "00559B:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkExaminer",
+  "ObjectBounds": {
+    "First": "-6, -4, 0",
+    "Second": "5, 4, 23"
+  },
+  "Model": {
+    "File": "Props\\Institute\\Institute_EyeExaminer.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Examiner"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "00556E:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkCigaretteCarton",
+  "ObjectBounds": {
+    "First": "-1, -10, 0",
+    "Second": "1, 10, 9"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\CigaretteCarton.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cigarette Carton"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "006E86:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRJunkCircuitboard",
+  "ObjectBounds": {
+    "First": "-10, -19, 0",
+    "Second": "10, 16, 7"
+  },
+  "Model": {
+    "File": "Props\\MilitaryCircuitBoard\\MilitaryCircuitBoard.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Circuitboard"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

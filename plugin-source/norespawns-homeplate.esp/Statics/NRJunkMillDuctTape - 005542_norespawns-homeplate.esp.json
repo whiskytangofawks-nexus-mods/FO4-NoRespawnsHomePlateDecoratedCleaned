@@ -1,0 +1,21 @@
+{
+  "FormKey": "005542:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRJunkMillDuctTape",
+  "ObjectBounds": {
+    "First": "-4, -4, -2",
+    "Second": "4, 4, 2"
+  },
+  "Model": {
+    "File": "Props\\Garage\\DuctTapeGarage01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Duct Tape"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

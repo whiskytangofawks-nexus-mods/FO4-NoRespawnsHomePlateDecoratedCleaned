@@ -1,0 +1,21 @@
+{
+  "FormKey": "00557C:norespawns-homeplate.esp",
+  "VersionControl": 10786,
+  "EditorID": "NRAidStimpack",
+  "ObjectBounds": {
+    "First": "-5, -13, 0",
+    "Second": "6, 11, 2"
+  },
+  "Model": {
+    "File": "Props\\Stimpack01.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Stimpack"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

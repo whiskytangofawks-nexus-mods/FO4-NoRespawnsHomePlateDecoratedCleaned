@@ -1,0 +1,21 @@
+{
+  "FormKey": "005574:norespawns-homeplate.esp",
+  "VersionControl": 10787,
+  "EditorID": "NRAidSteak",
+  "ObjectBounds": {
+    "First": "-2, -9, 0",
+    "Second": "2, 9, 12"
+  },
+  "Model": {
+    "File": "SetDressing\\FoodAndFoodWare\\SalisburySteak_Clean.nif",
+    "ColorRemappingIndex": 0.332,
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Steak"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}
