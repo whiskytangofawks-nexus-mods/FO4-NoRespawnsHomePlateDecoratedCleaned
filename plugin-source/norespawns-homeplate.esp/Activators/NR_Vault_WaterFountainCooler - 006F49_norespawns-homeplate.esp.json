@@ -14,8 +14,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "drinkingSound",
-            "Object": "0B24A2:Fallout4.esm"
+            "Name": "Tutorial",
+            "Object": "160147:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -24,18 +24,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "spellOnDrink",
-            "Object": "0B1ECD:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Tutorial",
-            "Object": "160147:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "chockingSoundMale",
-            "Object": "0B24A5:Fallout4.esm"
+            "Name": "ahhhSoundMale",
+            "Object": "0B24A4:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -44,8 +34,18 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "ahhhSoundMale",
-            "Object": "0B24A4:Fallout4.esm"
+            "Name": "chockingSoundMale",
+            "Object": "0B24A5:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "drinkingSound",
+            "Object": "0B24A2:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "spellOnDrink",
+            "Object": "0B1ECD:Fallout4.esm"
           }
         ]
       },

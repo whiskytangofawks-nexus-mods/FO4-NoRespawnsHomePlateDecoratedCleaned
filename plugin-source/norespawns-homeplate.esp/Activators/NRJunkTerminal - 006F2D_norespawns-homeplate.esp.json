@@ -13,14 +13,14 @@
             "Data": 10
           },
           {
-            "MutagenObjectType": "ScriptIntProperty",
-            "Name": "StageToCheck",
-            "Data": 100
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "MessageToShow",
             "Object": "072317:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptIntProperty",
+            "Name": "StageToCheck",
+            "Data": 100
           }
         ]
       }

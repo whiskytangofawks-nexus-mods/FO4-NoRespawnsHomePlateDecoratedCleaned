@@ -14,13 +14,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pLLI_Loot_Lock_Master",
-            "Object": "230756:Fallout4.esm"
+            "Name": "pLLI_Loot_Lock_Expert",
+            "Object": "230754:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pLLI_Loot_Lock_Expert",
-            "Object": "230754:Fallout4.esm"
+            "Name": "pLLI_Loot_Lock_Master",
+            "Object": "230756:Fallout4.esm"
           }
         ]
       }

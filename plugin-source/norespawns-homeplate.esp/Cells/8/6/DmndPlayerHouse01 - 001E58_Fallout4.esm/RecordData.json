@@ -1331,10 +1331,6 @@
       "CombinedMesh": 855727779
     }
   ],
-  "Timestamp": 10788,
-  "UnknownGroupData": 32759,
-  "PersistentTimestamp": 10788,
-  "PersistentUnknownGroupData": 557,
   "Persistent": [
     {
       "MutagenObjectType": "PlacedObject",
@@ -1351,7 +1347,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1638.5345, 855.00525, 64.462",
-      "Rotation": "0, -0, 0.07"
+      "Rotation": "0, 0, 0.07"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1368,7 +1364,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1616.8436, 712.6173, 64.462",
-      "Rotation": "0, -0, 0.25999904"
+      "Rotation": "0, 0, 0.25999904"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1385,7 +1381,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1488.216, 1183.6521, 64.46199",
-      "Rotation": "0, -0, 5.833185"
+      "Rotation": "0, 0, 5.833185"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1402,7 +1398,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1120.9326, 680.71826, 64.462",
-      "Rotation": "0, -0, 5.9631853"
+      "Rotation": "0, 0, 5.9631853"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1425,7 +1421,7 @@
         }
       ],
       "Position": "1462.2262, 1205.6091, 80.46199",
-      "Rotation": "0, -0, 0.819997"
+      "Rotation": "0, 0, 0.819997"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1448,7 +1444,7 @@
         }
       ],
       "Position": "1675.8323, 881.60095, 80.462",
-      "Rotation": "0, -0, 2.719998"
+      "Rotation": "0, 0, 2.719998"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1471,7 +1467,7 @@
         }
       ],
       "Position": "1660.7683, 737.09644, 80.462",
-      "Rotation": "0, -0, 3.129998"
+      "Rotation": "0, 0, 3.129998"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1505,7 +1501,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1565.8064, 1032.7141, 64.462",
-      "Rotation": "-0, -0, 2.362414"
+      "Rotation": "0, 0, 2.362414"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1524,19 +1520,9 @@
             "Flags": "Inherited",
             "Properties": [
               {
-                "MutagenObjectType": "ScriptBoolProperty",
-                "Name": "OwnedByPlayer",
-                "Data": true
-              },
-              {
                 "MutagenObjectType": "ScriptIntProperty",
                 "Name": "CurrentDraws",
                 "Data": 154
-              },
-              {
-                "MutagenObjectType": "ScriptIntProperty",
-                "Name": "MaxTriangles",
-                "Data": 1000000
               },
               {
                 "MutagenObjectType": "ScriptIntProperty",
@@ -1547,6 +1533,16 @@
                 "MutagenObjectType": "ScriptIntProperty",
                 "Name": "MaxDraws",
                 "Data": 1000
+              },
+              {
+                "MutagenObjectType": "ScriptIntProperty",
+                "Name": "MaxTriangles",
+                "Data": 1000000
+              },
+              {
+                "MutagenObjectType": "ScriptBoolProperty",
+                "Name": "OwnedByPlayer",
+                "Data": true
               }
             ]
           }
@@ -1578,7 +1574,7 @@
         }
       ],
       "Position": "1754.6604, -264.24658, 65.890305",
-      "Rotation": "0, -0, 1.449999"
+      "Rotation": "0, 0, 1.449999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1637,8 +1633,6 @@
       "Rotation": "0, 0, 4.5637674"
     }
   ],
-  "TemporaryTimestamp": 10788,
-  "TemporaryUnknownGroupData": 557,
   "Temporary": [
     {
       "MutagenObjectType": "PlacedObject",
@@ -1653,7 +1647,7 @@
       "Base": "0C570C:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "884.5704, -293.83304, 60.47047",
-      "Rotation": "0, -0, 0.51079583"
+      "Rotation": "0, 0, 0.51079583"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1683,7 +1677,7 @@
       "Base": "0C570C:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1012.1772, -253.55751, 60.47047",
-      "Rotation": "0, -0, 1.3007959"
+      "Rotation": "0, 0, 1.3007959"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1698,7 +1692,7 @@
       "Base": "0C570C:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "916.709, -385.13705, 60.47047",
-      "Rotation": "-0.08000288, -0, 5.9239726"
+      "Rotation": "-0.08000288, 0, 5.9239726"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1727,7 +1721,7 @@
       "Base": "0A1395:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1665.0565, -472.35086, 240.4497",
-      "Rotation": "0, -0, 5.9065876"
+      "Rotation": "0, 0, 5.9065876"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1759,7 +1753,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1490.3901, 1064.3164, 64.462",
-      "Rotation": "0, -0, 0.80999863"
+      "Rotation": "0, 0, 0.80999863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1775,7 +1769,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1568.9382, 1000.62976, 64.462",
-      "Rotation": "0, -0, 0.24000002"
+      "Rotation": "0, 0, 0.24000002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1797,7 +1791,7 @@
         }
       ],
       "Position": "1545.1315, 1007.9558, 117.462",
-      "Rotation": "0, -0, 0.31"
+      "Rotation": "0, 0, 0.31"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1835,7 +1829,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1714.2601, 592.7477, 64.46201",
-      "Rotation": "0, -0, 4.7231836"
+      "Rotation": "0, 0, 4.7231836"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1852,7 +1846,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1693.4332, 589.30774, 64.46201",
-      "Rotation": "0, -0, 4.7231836"
+      "Rotation": "0, 0, 4.7231836"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1869,7 +1863,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1716.2532, 781.68585, 64.46201",
-      "Rotation": "0, -0, 4.7231836"
+      "Rotation": "0, 0, 4.7231836"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1886,7 +1880,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1686.9261, 982.47107, 64.462",
-      "Rotation": "0, -0, 4.233183"
+      "Rotation": "0, 0, 4.233183"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1903,7 +1897,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1613.6351, 1118.7299, 64.462",
-      "Rotation": "0, -0, 5.293183"
+      "Rotation": "0, 0, 5.293183"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1920,7 +1914,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1603.3933, 1096.6456, 64.462",
-      "Rotation": "0, -0, 1.0915902"
+      "Rotation": "0, 0, 1.0915902"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1937,7 +1931,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1367.6069, 1258.2454, 64.46198",
-      "Rotation": "0, -0, 5.653183"
+      "Rotation": "0, 0, 5.653183"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1954,7 +1948,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1495.8871, 1287.5963, 64.462",
-      "Rotation": "0, -0, 3.663181"
+      "Rotation": "0, 0, 3.663181"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1971,7 +1965,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1195.2135, 1152.9918, 64.46198",
-      "Rotation": "0, -0, 2.6231804"
+      "Rotation": "0, 0, 2.6231804"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -1988,7 +1982,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "967.60895, 1021.9258, 64.462",
-      "Rotation": "0, -0, 5.763177"
+      "Rotation": "0, 0, 5.763177"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2005,7 +1999,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "957.9056, 900.4232, 64.462",
-      "Rotation": "0, -0, 1.2299945"
+      "Rotation": "0, 0, 1.2299945"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2022,7 +2016,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1042.3672, 661.4158, 64.462",
-      "Rotation": "0, -0, 4.3931828"
+      "Rotation": "0, 0, 4.3931828"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2061,7 +2055,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1240.6276, 460.74197, 64.462",
-      "Rotation": "0, -0, 3.183182"
+      "Rotation": "0, 0, 3.183182"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2078,7 +2072,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1341.8641, 296.7983, 64.462",
-      "Rotation": "0, -0, 4.7231827"
+      "Rotation": "0, 0, 4.7231827"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2095,7 +2089,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1361.55, 175.53444, 64.462",
-      "Rotation": "0, -0, 4.7331805"
+      "Rotation": "0, 0, 4.7331805"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2112,7 +2106,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1363.5736, 273.78946, 64.462",
-      "Rotation": "0, -0, 4.69318"
+      "Rotation": "0, 0, 4.69318"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2129,7 +2123,7 @@
       "LocationReference": "003967:Fallout4.esm",
       "Scale": 1.04,
       "Position": "1698.9528, 313.57098, 64.462",
-      "Rotation": "0, -0, 4.7531786"
+      "Rotation": "0, 0, 4.7531786"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2151,7 +2145,7 @@
         }
       ],
       "Position": "1094.716, 705.38245, 80.462",
-      "Rotation": "0, -0, 0.08"
+      "Rotation": "0, 0, 0.08"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2173,7 +2167,7 @@
         }
       ],
       "Position": "1142.4863, 655.76135, 80.462",
-      "Rotation": "0, -0, 0.9499987"
+      "Rotation": "0, 0, 0.9499987"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2195,7 +2189,7 @@
         }
       ],
       "Position": "1514.1748, 1155.7776, 80.46199",
-      "Rotation": "0, -0, 1.379998"
+      "Rotation": "0, 0, 1.379998"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2217,7 +2211,7 @@
         }
       ],
       "Position": "1475.7665, 1209.2266, 110.96101",
-      "Rotation": "0, -0, 2.569996"
+      "Rotation": "0, 0, 2.569996"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2239,7 +2233,7 @@
         }
       ],
       "Position": "1607.8512, 712.0032, 80.462",
-      "Rotation": "0, -0, 6.1531825"
+      "Rotation": "0, 0, 6.1531825"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2255,7 +2249,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1641.4897, 558.7715, 64.462",
-      "Rotation": "0, -0, 4.8331842"
+      "Rotation": "0, 0, 4.8331842"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2308,7 +2302,7 @@
         {
           "Unused": "0x3E1339",
           "Position": "0, 0, 7.6293945E-06",
-          "Rotation": "-1.4549965E-11, -0, -8.740023E-09"
+          "Rotation": "-1.4549965E-11, 0, -8.740023E-09"
         }
       ],
       "Layer": "137710:Fallout4.esm",
@@ -2384,7 +2378,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1634.658, 975.7406, 64.46199",
-      "Rotation": "0, -0, 4.3131843"
+      "Rotation": "0, 0, 4.3131843"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2406,7 +2400,7 @@
         }
       ],
       "Position": "1618.6459, 903.5288, 80.46198",
-      "Rotation": "0, -0, 5.9723873"
+      "Rotation": "0, 0, 5.9723873"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2422,7 +2416,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1646.8071, 942.5242, 64.462",
-      "Rotation": "0, -0, 4.712389"
+      "Rotation": "0, 0, 4.712389"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2444,7 +2438,7 @@
         }
       ],
       "Position": "1668.182, 806.4731, 81.61751",
-      "Rotation": "0, -0, 5.613185"
+      "Rotation": "0, 0, 5.613185"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2466,7 +2460,7 @@
         }
       ],
       "Position": "1630.0428, 859.8401, 78.462",
-      "Rotation": "0, -0, 4.9831862"
+      "Rotation": "0, 0, 4.9831862"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2488,7 +2482,7 @@
         }
       ],
       "Position": "1623.3722, 818.1134, 80.462006",
-      "Rotation": "0, -0, 0.36999965"
+      "Rotation": "0, 0, 0.36999965"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2510,7 +2504,7 @@
         }
       ],
       "Position": "1676.4222, 879.2269, 117.456795",
-      "Rotation": "0, -0, 5.0031843"
+      "Rotation": "0, 0, 5.0031843"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2532,7 +2526,7 @@
         }
       ],
       "Position": "1667.011, 737.419, 132.03549",
-      "Rotation": "0, -0, 4.8431854"
+      "Rotation": "0, 0, 4.8431854"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2548,7 +2542,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1179.6862, 1075.4778, 64.462",
-      "Rotation": "0, -0, 2.5699973"
+      "Rotation": "0, 0, 2.5699973"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2564,7 +2558,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1099.0118, 1013.95154, 64.46199",
-      "Rotation": "0, -0, 5.9731846"
+      "Rotation": "0, 0, 5.9731846"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2596,7 +2590,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1534.9163, 1097.6068, 64.462",
-      "Rotation": "0, -0, 5.882388"
+      "Rotation": "0, 0, 5.882388"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2633,7 +2627,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1294.5739, 513.79004, 64.462",
-      "Rotation": "0, -0, 4.953182"
+      "Rotation": "0, 0, 4.953182"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2792,7 +2786,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1466.6692, 1134.3544, 80.46199",
-      "Rotation": "0, -0, 0.4000001"
+      "Rotation": "0, 0, 0.4000001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2808,7 +2802,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1526.7562, 1091.1565, 142.462",
-      "Rotation": "0, -0, 0.5300001"
+      "Rotation": "0, 0, 0.5300001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2888,7 +2882,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1588.6128, 1009.6185, 117.88809",
-      "Rotation": "0, -0, 5.8231845"
+      "Rotation": "0, 0, 5.8231845"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2905,7 +2899,7 @@
         {
           "Unused": "0x041738",
           "Position": "0.0008544922, 0.0037231445, 1.6767197",
-          "Rotation": "-0, -0, 1.7463425E-07"
+          "Rotation": "0, 0, 1.7463425E-07"
         }
       ],
       "Layer": "137710:Fallout4.esm",
@@ -2926,7 +2920,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1401.7124, 265.81116, 64.462",
-      "Rotation": "0, -0, 4.719999"
+      "Rotation": "0, 0, 4.719999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2942,7 +2936,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1157.6648, 503.6981, 64.462",
-      "Rotation": "0, -0, 6.153185"
+      "Rotation": "0, 0, 6.153185"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2958,7 +2952,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1401.7986, 251.8067, 130.6495",
-      "Rotation": "0, -0, 2.1899996"
+      "Rotation": "0, 0, 2.1899996"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2974,7 +2968,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1587.8043, 519.90015, 64.462006",
-      "Rotation": "0, -0, 0.40999904"
+      "Rotation": "0, 0, 0.40999904"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3006,7 +3000,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1381.555, 832.2543, 64.462006",
-      "Rotation": "0, -0, 5.3931837"
+      "Rotation": "0, 0, 5.3931837"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3022,7 +3016,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1415.3605, 797.8368, 64.462006",
-      "Rotation": "0, -0, 1.1299982"
+      "Rotation": "0, 0, 1.1299982"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3038,7 +3032,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1334.4447, 894.0121, 64.46201",
-      "Rotation": "0, -0, 1.6099963"
+      "Rotation": "0, 0, 1.6099963"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3055,13 +3049,13 @@
         {
           "Unused": "0x040000",
           "Position": "-0.00012207031, 0.00024414062, 0",
-          "Rotation": "-0, -0, -1.452669E-06"
+          "Rotation": "0, 0, -1.452669E-06"
         }
       ],
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1544.8097, 1019.84106, 64.462006",
-      "Rotation": "0, -0, 1.5100001"
+      "Rotation": "0, 0, 1.5100001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3077,7 +3071,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1727.6497, 795.55505, 193.81277",
-      "Rotation": "0, -0, 1.5707966"
+      "Rotation": "0, 0, 1.5707966"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3109,7 +3103,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1544.3684, 1039.759, 117.462",
-      "Rotation": "0, -0, 5.333185"
+      "Rotation": "0, 0, 5.333185"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3125,7 +3119,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "982.25494, 907.17114, 64.462006",
-      "Rotation": "0, -0, 1.2500001"
+      "Rotation": "0, 0, 1.2500001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3141,7 +3135,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1171.0286, 514.8573, 83.63387",
-      "Rotation": "0, -0, 0.66"
+      "Rotation": "0, 0, 0.66"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3172,7 +3166,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1493.3748, 591.17737, 64.462",
-      "Rotation": "0, -0, 0.47999865"
+      "Rotation": "0, 0, 0.47999865"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3211,7 +3205,7 @@
         }
       ],
       "Position": "1182.061, -525.19977, 308.12582",
-      "Rotation": "0, -0, 5.9231834"
+      "Rotation": "0, 0, 5.9231834"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3226,7 +3220,7 @@
       "Base": "0913FB:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1105.0669, -393.37238, 310.31506",
-      "Rotation": "0, -0, 4.35"
+      "Rotation": "0, 0, 4.35"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3278,7 +3272,7 @@
       "Layer": "137710:Fallout4.esm",
       "LocationReference": "003967:Fallout4.esm",
       "Position": "1533.637, 553.18915, 64.46199",
-      "Rotation": "0, -0, 1.5707964"
+      "Rotation": "0, 0, 1.5707964"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3292,7 +3286,7 @@
         }
       ],
       "Position": "1013.98065, 952.9032, 64.462",
-      "Rotation": "0, -0, 4.203189"
+      "Rotation": "0, 0, 4.203189"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3306,7 +3300,7 @@
         }
       ],
       "Position": "1160.6633, 664.7592, 64.46201",
-      "Rotation": "0, -0, 4.4031878"
+      "Rotation": "0, 0, 4.4031878"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3314,7 +3308,7 @@
       "VersionControl": 10572,
       "Base": "08C18C:Fallout4.esm",
       "Position": "1138.3768, 1107.5911, 116.23223",
-      "Rotation": "0, -0, 1.0200015"
+      "Rotation": "0, 0, 1.0200015"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3322,7 +3316,7 @@
       "VersionControl": 10572,
       "Base": "0BA59B:Fallout4.esm",
       "Position": "1270.0262, 1178.8724, 64.712",
-      "Rotation": "0, -0, 5.703186"
+      "Rotation": "0, 0, 5.703186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3330,7 +3324,7 @@
       "VersionControl": 10572,
       "Base": "0BA5A4:Fallout4.esm",
       "Position": "1212.488, 1141.1313, 64.46201",
-      "Rotation": "0, -0, 2.5000007"
+      "Rotation": "0, 0, 2.5000007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3338,7 +3332,7 @@
       "VersionControl": 10572,
       "Base": "0BA591:Fallout4.esm",
       "Position": "1259.4531, 1118.291, 64.462",
-      "Rotation": "0, -0, 5.6831865"
+      "Rotation": "0, 0, 5.6831865"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3352,7 +3346,7 @@
         }
       ],
       "Position": "1469.0408, 1160.7351, 64.712",
-      "Rotation": "0, -0, 2.5000014"
+      "Rotation": "0, 0, 2.5000014"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3360,7 +3354,7 @@
       "VersionControl": 10572,
       "Base": "049DA1:Fallout4.esm",
       "Position": "1694.0023, 703.1805, 64.46201",
-      "Rotation": "0, -0, 1.56"
+      "Rotation": "0, 0, 1.56"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3374,7 +3368,7 @@
         }
       ],
       "Position": "1665.2229, 859.8565, 64.46198",
-      "Rotation": "0, -0, 1.6000004"
+      "Rotation": "0, 0, 1.6000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3382,7 +3376,7 @@
       "VersionControl": 10572,
       "Base": "0211F5:Fallout4.esm",
       "Position": "1329.5646, 1202.9174, 64.46201",
-      "Rotation": "0, -0, 1.04"
+      "Rotation": "0, 0, 1.04"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3390,7 +3384,7 @@
       "VersionControl": 10572,
       "Base": "0211F7:Fallout4.esm",
       "Position": "1658.0652, 993.6009, 64.462",
-      "Rotation": "0, -0, 5.783186"
+      "Rotation": "0, 0, 5.783186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3398,7 +3392,7 @@
       "VersionControl": 10572,
       "Base": "0211F6:Fallout4.esm",
       "Position": "1658.8406, 996.5662, 94.42135",
-      "Rotation": "0, -0, 5.783186"
+      "Rotation": "0, 0, 5.783186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3406,7 +3400,7 @@
       "VersionControl": 10572,
       "Base": "1C244E:Fallout4.esm",
       "Position": "1193.3553, 512.6531, 64.462",
-      "Rotation": "0, -0, 4.620001"
+      "Rotation": "0, 0, 4.620001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3423,7 +3417,7 @@
       "VersionControl": 10572,
       "Base": "018FAA:Fallout4.esm",
       "Position": "1057.2825, 792.4172, 254.8551",
-      "Rotation": "0, -0, 1.2800013"
+      "Rotation": "0, 0, 1.2800013"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3443,7 +3437,7 @@
       "Base": "12B952:Fallout4.esm",
       "Scale": 0.24,
       "Position": "1380.371, 1280.8765, 242.77716",
-      "Rotation": "0, -0, 5.643186"
+      "Rotation": "0, 0, 5.643186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3452,7 +3446,7 @@
       "Base": "0F0D38:Fallout4.esm",
       "Scale": 0.85999995,
       "Position": "1379.4365, 1279.1901, 179.14139",
-      "Rotation": "0, -0, 5.623186"
+      "Rotation": "0, 0, 5.623186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3461,7 +3455,7 @@
       "Base": "1140FE:Fallout4.esm",
       "Scale": 0.29999998,
       "Position": "956.3017, 883.88635, 196.85785",
-      "Rotation": "0, -0, 4.3631873"
+      "Rotation": "0, 0, 4.3631873"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3469,7 +3463,7 @@
       "VersionControl": 10572,
       "Base": "24094A:Fallout4.esm",
       "Position": "935.6726, 938.7978, 196.14948",
-      "Rotation": "0, -0, 5.9431863"
+      "Rotation": "0, 0, 5.9431863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3478,7 +3472,7 @@
       "Base": "23AE14:Fallout4.esm",
       "Scale": 0.51,
       "Position": "958.12744, 1028.8323, 207.43207",
-      "Rotation": "0, -0, 1.0600002"
+      "Rotation": "0, 0, 1.0600002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3487,7 +3481,7 @@
       "Base": "23AE14:Fallout4.esm",
       "Scale": 0.51,
       "Position": "958.12744, 1028.8323, 228.47787",
-      "Rotation": "0, -0, 1.0600002"
+      "Rotation": "0, 0, 1.0600002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3496,7 +3490,7 @@
       "Base": "1628AA:Fallout4.esm",
       "Scale": 0.55,
       "Position": "1625.39, 1081.1815, 64.712",
-      "Rotation": "0, -0, 2.580002"
+      "Rotation": "0, 0, 2.580002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3504,7 +3498,7 @@
       "VersionControl": 10572,
       "Base": "0E7D9A:Fallout4.esm",
       "Position": "1608.5994, 1135.3978, 64.46203",
-      "Rotation": "0, -0, 1.1200005"
+      "Rotation": "0, 0, 1.1200005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3512,7 +3506,7 @@
       "VersionControl": 10572,
       "Base": "0211F7:Fallout4.esm",
       "Position": "1682.9255, 466.2003, 64.46204",
-      "Rotation": "0, -0, 6.2031865"
+      "Rotation": "0, 0, 6.2031865"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3521,7 +3515,7 @@
       "Base": "0AB2D7:Fallout4.esm",
       "Scale": 0.39,
       "Position": "1330.1592, 993.0784, 374.07355",
-      "Rotation": "0, -0, 1.5431868"
+      "Rotation": "0, 0, 1.5431868"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3530,7 +3524,7 @@
       "Base": "023D58:Fallout4.esm",
       "Scale": 0.34,
       "Position": "1330.398, 746.07574, 242.32352",
-      "Rotation": "0, -0, 1.5600013"
+      "Rotation": "0, 0, 1.5600013"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3539,7 +3533,7 @@
       "Base": "0AC005:Fallout4.esm",
       "Scale": 1.42,
       "Position": "1323.6687, 982.9956, 228.72044",
-      "Rotation": "0, -0, 1.5536358"
+      "Rotation": "0, 0, 1.5536358"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3547,7 +3541,7 @@
       "VersionControl": 10572,
       "Base": "0AC001:Fallout4.esm",
       "Position": "1380.1492, 1277.1707, 278.34912",
-      "Rotation": "0, -0, 5.6631894"
+      "Rotation": "0, 0, 5.6631894"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3556,7 +3550,7 @@
       "Base": "0AC007:Fallout4.esm",
       "Scale": 1.49,
       "Position": "1328.3827, 537.72363, 243.73515",
-      "Rotation": "0, -0, 1.5400007"
+      "Rotation": "0, 0, 1.5400007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3565,7 +3559,7 @@
       "Base": "017D5B:Fallout4.esm",
       "Scale": 0.31,
       "Position": "1484.3593, 1303.9763, 396.79276",
-      "Rotation": "0, -0, 0.50000066"
+      "Rotation": "0, 0, 0.50000066"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3574,7 +3568,7 @@
       "Base": "09BF19:Fallout4.esm",
       "Scale": 0.28,
       "Position": "1228.5135, 612.58997, 293.7254",
-      "Rotation": "0, -0, 3.9000037"
+      "Rotation": "0, 0, 3.9000037"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3583,7 +3577,7 @@
       "Base": "0ABFF5:Fallout4.esm",
       "Scale": 0.68,
       "Position": "1197.4392, 1163.0051, 189.23576",
-      "Rotation": "0, -0, 5.7631865"
+      "Rotation": "0, 0, 5.7631865"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3592,7 +3586,7 @@
       "Base": "0ABFD9:Fallout4.esm",
       "Scale": 0.65999997,
       "Position": "1308.3108, 1211.5286, 252.9313",
-      "Rotation": "0, -0, 2.56"
+      "Rotation": "0, 0, 2.56"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3601,7 +3595,7 @@
       "Base": "22B68E:Fallout4.esm",
       "Scale": 0.41,
       "Position": "989.0291, 962.41504, 77.24716",
-      "Rotation": "0, -0, 4.2000036"
+      "Rotation": "0, 0, 4.2000036"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3617,7 +3611,7 @@
       "VersionControl": 10574,
       "Base": "0AB720:Fallout4.esm",
       "Position": "1005.29767, -534.0797, 78.16774",
-      "Rotation": "0, -0, 4.340001"
+      "Rotation": "0, 0, 4.340001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3625,7 +3619,7 @@
       "VersionControl": 10574,
       "Base": "1A8A30:Fallout4.esm",
       "Position": "1005.7624, -535.2011, 77.89258",
-      "Rotation": "0, -0, 4.340001"
+      "Rotation": "0, 0, 4.340001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3633,7 +3627,7 @@
       "VersionControl": 10574,
       "Base": "1715FE:Fallout4.esm",
       "Position": "1203.1631, -595.5448, 308.885",
-      "Rotation": "0, -0, 4.340001"
+      "Rotation": "0, 0, 4.340001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3641,7 +3635,7 @@
       "VersionControl": 10574,
       "Base": "1A8B42:Fallout4.esm",
       "Position": "1079.6276, -414.67365, 419.41348",
-      "Rotation": "0, -0, 2.7600014"
+      "Rotation": "0, 0, 2.7600014"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3649,7 +3643,7 @@
       "VersionControl": 10574,
       "Base": "23AE16:Fallout4.esm",
       "Position": "1118.5825, -519.13794, 400.20483",
-      "Rotation": "0, -0, 5.923186"
+      "Rotation": "0, 0, 5.923186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3666,7 +3660,7 @@
       "Base": "0E0B84:Fallout4.esm",
       "Scale": 0.69,
       "Position": "1347.9279, -209.96992, 318.49298",
-      "Rotation": "0, -0, 5.9231863"
+      "Rotation": "0, 0, 5.9231863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3675,7 +3669,7 @@
       "Base": "0E0B85:Fallout4.esm",
       "Scale": 0.64,
       "Position": "1456.7886, -266.37936, 317.99826",
-      "Rotation": "0, -0, 1.2800031"
+      "Rotation": "0, 0, 1.2800031"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3692,7 +3686,7 @@
       "VersionControl": 10574,
       "Base": "1A6E3E:Fallout4.esm",
       "Position": "1333.2533, -385.08676, 308.38187",
-      "Rotation": "0, -0, 0.48000005"
+      "Rotation": "0, 0, 0.48000005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3701,7 +3695,7 @@
       "Base": "0C573D:Fallout4.esm",
       "Scale": 0.85999995,
       "Position": "1357.8105, -300.60928, 308.05777",
-      "Rotation": "0, -0, 1.2400011"
+      "Rotation": "0, 0, 1.2400011"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3710,7 +3704,7 @@
       "Base": "0C5747:Fallout4.esm",
       "Scale": 0.82,
       "Position": "1279.9324, -366.72296, 308.05774",
-      "Rotation": "0, -0, 5.9831862"
+      "Rotation": "0, 0, 5.9831862"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3719,7 +3713,7 @@
       "Base": "0C5746:Fallout4.esm",
       "Scale": 0.83,
       "Position": "1379.7688, -372.3802, 308.05774",
-      "Rotation": "0, -0, 1.2800003"
+      "Rotation": "0, 0, 1.2800003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3745,7 +3739,7 @@
       "VersionControl": 10578,
       "Base": "017DD7:Fallout4.esm",
       "Position": "1071.9055, -321.75137, 308.7026",
-      "Rotation": "0, -0, 1.2200004"
+      "Rotation": "0, 0, 1.2200004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3753,7 +3747,7 @@
       "VersionControl": 10578,
       "Base": "1D4A72:Fallout4.esm",
       "Position": "1381.0024, -3.7978592, 67.32098",
-      "Rotation": "0, -0, 6.083186"
+      "Rotation": "0, 0, 6.083186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3761,7 +3755,7 @@
       "VersionControl": 10578,
       "Base": "074BB0:Fallout4.esm",
       "Position": "1394.9102, 95.16444, 67.32099",
-      "Rotation": "0, -0, 1.32"
+      "Rotation": "0, 0, 1.32"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3769,7 +3763,7 @@
       "VersionControl": 10578,
       "Base": "075F4B:Fallout4.esm",
       "Position": "1468.8965, 112.01068, 67.32099",
-      "Rotation": "0, -0, 1.4600005"
+      "Rotation": "0, 0, 1.4600005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3777,7 +3771,7 @@
       "VersionControl": 10578,
       "Base": "135E6A:Fallout4.esm",
       "Position": "1716.516, -72.39108, 67.32099",
-      "Rotation": "0, -0, 1.3431897"
+      "Rotation": "0, 0, 1.3431897"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3785,7 +3779,7 @@
       "VersionControl": 10578,
       "Base": "1A6E50:Fallout4.esm",
       "Position": "1376.3134, 162.01756, 67.32099",
-      "Rotation": "0, -0, 1.3800004"
+      "Rotation": "0, 0, 1.3800004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3793,7 +3787,7 @@
       "VersionControl": 10618,
       "Base": "0211F5:Fallout4.esm",
       "Position": "1325.6552, -544.95746, 316.50348",
-      "Rotation": "0, -0, 5.983186"
+      "Rotation": "0, 0, 5.983186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3801,7 +3795,7 @@
       "VersionControl": 10618,
       "Base": "0211F7:Fallout4.esm",
       "Position": "1400.9731, -510.02933, 317.10565",
-      "Rotation": "0, -0, 1.1600021"
+      "Rotation": "0, 0, 1.1600021"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3809,7 +3803,7 @@
       "VersionControl": 10786,
       "Base": "04D208:Fallout4.esm",
       "Position": "1549.4098, 1201.5168, 64.462",
-      "Rotation": "0, -0, 0.9968136"
+      "Rotation": "0, 0, 0.9968136"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3826,7 +3820,7 @@
       "VersionControl": 10618,
       "Base": "1A5989:Fallout4.esm",
       "Position": "1391.8179, -527.1243, 67.257065",
-      "Rotation": "0, -0, 4.363188"
+      "Rotation": "0, 0, 4.363188"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3834,7 +3828,7 @@
       "VersionControl": 10618,
       "Base": "1A7244:Fallout4.esm",
       "Position": "1299.7999, -544.7484, 67.25707",
-      "Rotation": "0, -0, 1.2400014"
+      "Rotation": "0, 0, 1.2400014"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3842,7 +3836,7 @@
       "VersionControl": 10618,
       "Base": "1A7246:Fallout4.esm",
       "Position": "1464.8927, -479.47937, 66.25239",
-      "Rotation": "0, -0, 1.1800003"
+      "Rotation": "0, 0, 1.1800003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3850,7 +3844,7 @@
       "VersionControl": 10618,
       "Base": "1A6E57:Fallout4.esm",
       "Position": "1273.5544, -578.7883, 67.25708",
-      "Rotation": "0, -0, 5.9031863"
+      "Rotation": "0, 0, 5.9031863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3862,7 +3856,7 @@
       ],
       "Base": "075F4A:Fallout4.esm",
       "Position": "1724.5151, -143.09972, 67.25708",
-      "Rotation": "0, -0, 1.1600019"
+      "Rotation": "0, 0, 1.1600019"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3870,7 +3864,7 @@
       "VersionControl": 10618,
       "Base": "17A632:Fallout4.esm",
       "Position": "1423.4117, -362.90598, 365.49557",
-      "Rotation": "0, -0, 6.1600003"
+      "Rotation": "0, 0, 6.1600003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3878,7 +3872,7 @@
       "VersionControl": 10618,
       "Base": "01F449:Fallout4.esm",
       "Position": "1346.9606, -414.40622, 66.25237",
-      "Rotation": "0, -0, 1.2000008"
+      "Rotation": "0, 0, 1.2000008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3886,7 +3880,7 @@
       "VersionControl": 10618,
       "Base": "027EB4:Fallout4.esm",
       "Position": "1570.3646, -259.51666, 67.11261",
-      "Rotation": "0, -0, 6.143186"
+      "Rotation": "0, 0, 6.143186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3894,7 +3888,7 @@
       "VersionControl": 10618,
       "Base": "04D1CE:Fallout4.esm",
       "Position": "1521.5096, 72.89535, 67.32099",
-      "Rotation": "0, -0, 6.103186"
+      "Rotation": "0, 0, 6.103186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3919,7 +3913,7 @@
       "VersionControl": 10786,
       "Base": "0B0566:Fallout4.esm",
       "Position": "1080.2186, -353.59177, 437.7026",
-      "Rotation": "0, -0, 2.7268164"
+      "Rotation": "0, 0, 2.7268164"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3937,7 +3931,7 @@
       "Base": "023B35:Fallout4.esm",
       "Scale": 0.55,
       "Position": "1355.7614, 60.118584, 245.1067",
-      "Rotation": "0, -0, 4.520001"
+      "Rotation": "0, 0, 4.520001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3960,7 +3954,7 @@
         "Type": "Box"
       },
       "Position": "1196.2916, -315.9752, 453.34738",
-      "Rotation": "0, -0, 2.9307961"
+      "Rotation": "0, 0, 2.9307961"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3969,7 +3963,7 @@
       "Base": "0FD394:Fallout4.esm",
       "Scale": 0.51,
       "Position": "1088.8818, -356.96082, 405.7026",
-      "Rotation": "0, -0, 4.3131857"
+      "Rotation": "0, 0, 4.3131857"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3978,7 +3972,7 @@
       "Base": "248715:Fallout4.esm",
       "Scale": 0.41,
       "Position": "1673.8942, 619.941, 236.4223",
-      "Rotation": "0, -0, 5.4031863"
+      "Rotation": "0, 0, 5.4031863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -3986,7 +3980,7 @@
       "VersionControl": 10786,
       "Base": "22B997:Fallout4.esm",
       "Position": "1686.6094, 743.3431, 120.81243",
-      "Rotation": "0, -0, 1.4600003"
+      "Rotation": "0, 0, 1.4600003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4001,7 +3995,7 @@
       "VersionControl": 10786,
       "Base": "22B999:Fallout4.esm",
       "Position": "1681.8254, 737.6507, 121.52461",
-      "Rotation": "-0.11999973, -0, 3.2600002"
+      "Rotation": "-0.11999973, 0, 3.2600002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4009,7 +4003,7 @@
       "VersionControl": 10786,
       "Base": "246B0A:Fallout4.esm",
       "Position": "1684.446, 703.0066, 120.045654",
-      "Rotation": "0, -0, 6.1431875"
+      "Rotation": "0, 0, 6.1431875"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4017,7 +4011,7 @@
       "VersionControl": 10786,
       "Base": "246B09:Fallout4.esm",
       "Position": "1683.5415, 685.35724, 121.83799",
-      "Rotation": "0, -0, 3.3200004"
+      "Rotation": "0, 0, 3.3200004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4033,7 +4027,7 @@
       "VersionControl": 10786,
       "Base": "005522:norespawns-homeplate.esp",
       "Position": "1576.3547, 1218.246, 232.70287",
-      "Rotation": "0, -0, 1.1000004"
+      "Rotation": "0, 0, 1.1000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4041,7 +4035,7 @@
       "VersionControl": 10786,
       "Base": "005539:norespawns-homeplate.esp",
       "Position": "1643.4473, 748.40485, 64.71201",
-      "Rotation": "0, -0, 6.0431867"
+      "Rotation": "0, 0, 6.0431867"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4049,7 +4043,7 @@
       "VersionControl": 10786,
       "Base": "005539:norespawns-homeplate.esp",
       "Position": "1366.0344, 1168.2833, 64.46202",
-      "Rotation": "0, -0, 6.0431867"
+      "Rotation": "0, 0, 6.0431867"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4057,7 +4051,7 @@
       "VersionControl": 10786,
       "Base": "005539:norespawns-homeplate.esp",
       "Position": "1150.0487, 591.1153, 64.462",
-      "Rotation": "0, -0, 5.6631875"
+      "Rotation": "0, 0, 5.6631875"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4065,7 +4059,7 @@
       "VersionControl": 10786,
       "Base": "22B992:Fallout4.esm",
       "Position": "1681.3551, 656.40027, 120.586784",
-      "Rotation": "0, -0, 5.7400007"
+      "Rotation": "0, 0, 5.7400007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4073,7 +4067,7 @@
       "VersionControl": 10786,
       "Base": "00553E:norespawns-homeplate.esp",
       "Position": "1658.1466, 652.4519, 64.71198",
-      "Rotation": "0, -0, 1.5400002"
+      "Rotation": "0, 0, 1.5400002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4081,7 +4075,7 @@
       "VersionControl": 10786,
       "Base": "00553E:norespawns-homeplate.esp",
       "Position": "1506.6926, 1242.1138, 64.75292",
-      "Rotation": "0, -0, 3.999999"
+      "Rotation": "0, 0, 3.999999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4089,7 +4083,7 @@
       "VersionControl": 10786,
       "Base": "00553E:norespawns-homeplate.esp",
       "Position": "1087.3993, 728.45685, 64.46199",
-      "Rotation": "0, -0, 3.5400007"
+      "Rotation": "0, 0, 3.5400007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4111,7 +4105,7 @@
       "VersionControl": 10786,
       "Base": "005545:norespawns-homeplate.esp",
       "Position": "1697.8077, 669.3987, 121.03433",
-      "Rotation": "0, -0, 0.25999996"
+      "Rotation": "0, 0, 0.25999996"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4126,7 +4120,7 @@
       "VersionControl": 10786,
       "Base": "00554F:norespawns-homeplate.esp",
       "Position": "1711.1687, 839.7957, 120.395424",
-      "Rotation": "0, -0, 1.3000001"
+      "Rotation": "0, 0, 1.3000001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4141,7 +4135,7 @@
       "VersionControl": 10786,
       "Base": "005588:norespawns-homeplate.esp",
       "Position": "1552.391, 1151.36, 65.08392",
-      "Rotation": "0, -0, 0.76000005"
+      "Rotation": "0, 0, 0.76000005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4149,7 +4143,7 @@
       "VersionControl": 10786,
       "Base": "00558A:norespawns-homeplate.esp",
       "Position": "1551.2712, 1152.603, 84.69494",
-      "Rotation": "0, -0, 5.4831862"
+      "Rotation": "0, 0, 5.4831862"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4157,7 +4151,7 @@
       "VersionControl": 10786,
       "Base": "005589:norespawns-homeplate.esp",
       "Position": "1550.0822, 1179.0883, 130.6495",
-      "Rotation": "0, -0, 1.1199999"
+      "Rotation": "0, 0, 1.1199999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4172,7 +4166,7 @@
       "VersionControl": 10786,
       "Base": "005565:norespawns-homeplate.esp",
       "Position": "1545.6234, 1215.708, 130.84262",
-      "Rotation": "0, -0, 0.3800005"
+      "Rotation": "0, 0, 0.3800005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4187,7 +4181,7 @@
       "VersionControl": 10786,
       "Base": "005545:norespawns-homeplate.esp",
       "Position": "1511.0034, 1277.2339, 162.19836",
-      "Rotation": "0, -0, 5.1231866"
+      "Rotation": "0, 0, 5.1231866"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4195,7 +4189,7 @@
       "VersionControl": 10786,
       "Base": "005590:norespawns-homeplate.esp",
       "Position": "1498.3176, 1273.8905, 163.50206",
-      "Rotation": "0, -0, 5.503186"
+      "Rotation": "0, 0, 5.503186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4204,7 +4198,7 @@
       "Base": "00555E:norespawns-homeplate.esp",
       "Scale": 0.75,
       "Position": "1702.9026, 619.9077, 163.50603",
-      "Rotation": "0, -0, 1.1400003"
+      "Rotation": "0, 0, 1.1400003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4212,7 +4206,7 @@
       "VersionControl": 10786,
       "Base": "005568:norespawns-homeplate.esp",
       "Position": "1679.098, 538.4124, 161.26117",
-      "Rotation": "0, -0, 4.483188"
+      "Rotation": "0, 0, 4.483188"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4220,7 +4214,7 @@
       "VersionControl": 10786,
       "Base": "005553:norespawns-homeplate.esp",
       "Position": "1700.8584, 592.9507, 157.9401",
-      "Rotation": "0, -0, 0.52000004"
+      "Rotation": "0, 0, 0.52000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4228,7 +4222,7 @@
       "VersionControl": 10786,
       "Base": "005553:norespawns-homeplate.esp",
       "Position": "1705.4188, 617.4477, 236.87086",
-      "Rotation": "0, -0, 4.9231873"
+      "Rotation": "0, 0, 4.9231873"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4236,7 +4230,7 @@
       "VersionControl": 10786,
       "Base": "005564:norespawns-homeplate.esp",
       "Position": "1705.7814, 543.86694, 197.7676",
-      "Rotation": "0, -0, 2.040002"
+      "Rotation": "0, 0, 2.040002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4251,7 +4245,7 @@
       "VersionControl": 10786,
       "Base": "005589:norespawns-homeplate.esp",
       "Position": "1709.0837, 580.3326, 197.75597",
-      "Rotation": "0, -0, 2.2800014"
+      "Rotation": "0, 0, 2.2800014"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4259,7 +4253,7 @@
       "VersionControl": 10786,
       "Base": "005572:norespawns-homeplate.esp",
       "Position": "1698.2938, 620.5141, 197.30246",
-      "Rotation": "0, -0, 1.4800004"
+      "Rotation": "0, 0, 1.4800004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4267,7 +4261,7 @@
       "VersionControl": 10786,
       "Base": "00558D:norespawns-homeplate.esp",
       "Position": "1681.0314, 621.0976, 197.33168",
-      "Rotation": "0, -0, 1.0600026"
+      "Rotation": "0, 0, 1.0600026"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4275,7 +4269,7 @@
       "VersionControl": 10786,
       "Base": "00553E:norespawns-homeplate.esp",
       "Position": "1699.7476, 600.10876, 236.64345",
-      "Rotation": "0, -0, 0.11681563"
+      "Rotation": "0, 0, 0.11681563"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4283,7 +4277,7 @@
       "VersionControl": 10786,
       "Base": "00554E:norespawns-homeplate.esp",
       "Position": "978.71423, -494.18784, 144.1287",
-      "Rotation": "0, -0, 1.8800001"
+      "Rotation": "0, 0, 1.8800001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4291,7 +4285,7 @@
       "VersionControl": 10787,
       "Base": "0AEF57:Fallout4.esm",
       "Position": "1495.337, 658.9624, 64.462",
-      "Rotation": "0, -0, 1.4000005"
+      "Rotation": "0, 0, 1.4000005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4299,7 +4293,7 @@
       "VersionControl": 10787,
       "Base": "0AEF5C:Fallout4.esm",
       "Position": "1461.3693, 959.0069, 64.462",
-      "Rotation": "0, -0, 6.0431857"
+      "Rotation": "0, 0, 6.0431857"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4307,7 +4301,7 @@
       "VersionControl": 10787,
       "Base": "249EA8:Fallout4.esm",
       "Position": "1609.1372, 1154.052, 175.46654",
-      "Rotation": "0, -0, 1.1000004"
+      "Rotation": "0, 0, 1.1000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4316,7 +4310,7 @@
       "Base": "12B952:Fallout4.esm",
       "Scale": 0.53,
       "Position": "1611.3672, 1152.9791, 329.9766",
-      "Rotation": "0, -0, 1.0800004"
+      "Rotation": "0, 0, 1.0800004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4325,7 +4319,7 @@
       "Base": "23AE14:Fallout4.esm",
       "Scale": 0.51,
       "Position": "1609.5641, 1152.4208, 219.87584",
-      "Rotation": "0, -0, 2.7000005"
+      "Rotation": "0, 0, 2.7000005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4334,7 +4328,7 @@
       "Base": "23AE14:Fallout4.esm",
       "Scale": 0.51,
       "Position": "1609.5641, 1152.4208, 246.08488",
-      "Rotation": "0, -0, 2.7000005"
+      "Rotation": "0, 0, 2.7000005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4343,7 +4337,7 @@
       "Base": "115996:Fallout4.esm",
       "Scale": 0.24,
       "Position": "1690.7316, 993.998, 321.46588",
-      "Rotation": "0, -0, 1.1000004"
+      "Rotation": "0, 0, 1.1000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4352,7 +4346,7 @@
       "Base": "178BC1:Fallout4.esm",
       "Scale": 0.37,
       "Position": "1609.5342, 1155.1058, 274.37",
-      "Rotation": "0, -0, 1.0800002"
+      "Rotation": "0, 0, 1.0800002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4360,7 +4354,7 @@
       "VersionControl": 10787,
       "Base": "09B05A:Fallout4.esm",
       "Position": "1756.7493, -63.103733, 247.25494",
-      "Rotation": "0, -0, 4.580001"
+      "Rotation": "0, 0, 4.580001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4384,7 +4378,7 @@
       "VersionControl": 10787,
       "Base": "00559E:norespawns-homeplate.esp",
       "Position": "942.3529, 1013.0507, 207.88654",
-      "Rotation": "0, -0, 5.743186"
+      "Rotation": "0, 0, 5.743186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4392,7 +4386,7 @@
       "VersionControl": 10787,
       "Base": "00559E:norespawns-homeplate.esp",
       "Position": "942.3529, 1013.0507, 211.37918",
-      "Rotation": "0, -0, 5.743186"
+      "Rotation": "0, 0, 5.743186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4400,7 +4394,7 @@
       "VersionControl": 10787,
       "Base": "005573:norespawns-homeplate.esp",
       "Position": "954.2639, 1020.2745, 207.88654",
-      "Rotation": "0, -0, 3.9631863"
+      "Rotation": "0, 0, 3.9631863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4408,7 +4402,7 @@
       "VersionControl": 10787,
       "Base": "005573:norespawns-homeplate.esp",
       "Position": "962.7311, 1025.0447, 207.88654",
-      "Rotation": "0, -0, 3.9831867"
+      "Rotation": "0, 0, 3.9831867"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4416,7 +4410,7 @@
       "VersionControl": 10787,
       "Base": "00557C:norespawns-homeplate.esp",
       "Position": "996.3119, 904.1193, 120.336975",
-      "Rotation": "0, -0, 5.503186"
+      "Rotation": "0, 0, 5.503186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4424,7 +4418,7 @@
       "VersionControl": 10787,
       "Base": "005570:norespawns-homeplate.esp",
       "Position": "1003.05255, 1043.8507, 120.33696",
-      "Rotation": "0, -0, 6.2231855"
+      "Rotation": "0, 0, 6.2231855"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4432,7 +4426,7 @@
       "VersionControl": 10787,
       "Base": "005595:norespawns-homeplate.esp",
       "Position": "1000.99243, 912.3691, 120.33697",
-      "Rotation": "0, -0, 5.543186"
+      "Rotation": "0, 0, 5.543186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4440,7 +4434,7 @@
       "VersionControl": 10787,
       "Base": "006523:norespawns-homeplate.esp",
       "Position": "938.0575, 1011.1492, 228.93234",
-      "Rotation": "0, -0, 4.003188"
+      "Rotation": "0, 0, 4.003188"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4448,7 +4442,7 @@
       "VersionControl": 10787,
       "Base": "006523:norespawns-homeplate.esp",
       "Position": "946.46826, 1016.05365, 228.93234",
-      "Rotation": "0, -0, 4.123188"
+      "Rotation": "0, 0, 4.123188"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4456,7 +4450,7 @@
       "VersionControl": 10787,
       "Base": "0055A0:norespawns-homeplate.esp",
       "Position": "953.3909, 1019.84247, 228.93234",
-      "Rotation": "0, -0, 4.283186"
+      "Rotation": "0, 0, 4.283186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4464,7 +4458,7 @@
       "VersionControl": 10787,
       "Base": "0055A0:norespawns-homeplate.esp",
       "Position": "958.5112, 1023.16565, 228.93234",
-      "Rotation": "0, -0, 3.9231865"
+      "Rotation": "0, 0, 3.9231865"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4472,7 +4466,7 @@
       "VersionControl": 10787,
       "Base": "005580:norespawns-homeplate.esp",
       "Position": "939.83514, 1013.0064, 214.64676",
-      "Rotation": "0, -0, 5.863186"
+      "Rotation": "0, 0, 5.863186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4496,7 +4490,7 @@
       "VersionControl": 10787,
       "Base": "00559F:norespawns-homeplate.esp",
       "Position": "965.22565, 1026.0665, 228.8564",
-      "Rotation": "0, -0, 1.2"
+      "Rotation": "0, 0, 1.2"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4504,7 +4498,7 @@
       "VersionControl": 10787,
       "Base": "00559E:norespawns-homeplate.esp",
       "Position": "981.32465, 1035.1376, 228.93234",
-      "Rotation": "0, -0, 5.743186"
+      "Rotation": "0, 0, 5.743186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4512,7 +4506,7 @@
       "VersionControl": 10787,
       "Base": "00559E:norespawns-homeplate.esp",
       "Position": "981.32465, 1035.1376, 232.05705",
-      "Rotation": "0, -0, 5.743186"
+      "Rotation": "0, 0, 5.743186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4520,7 +4514,7 @@
       "VersionControl": 10787,
       "Base": "00557C:norespawns-homeplate.esp",
       "Position": "981.7823, 1034.7959, 235.32463",
-      "Rotation": "0, -0, 4.040001"
+      "Rotation": "0, 0, 4.040001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4528,7 +4522,7 @@
       "VersionControl": 10787,
       "Base": "005580:norespawns-homeplate.esp",
       "Position": "1549.0386, 1182.3917, 150.80292",
-      "Rotation": "0, -0, 0.71999997"
+      "Rotation": "0, 0, 0.71999997"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4536,7 +4530,7 @@
       "VersionControl": 10787,
       "Base": "1DFD69:Fallout4.esm",
       "Position": "1273.6273, 475.00314, 64.462",
-      "Rotation": "0, -0, 1.6800004"
+      "Rotation": "0, 0, 1.6800004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4551,7 +4545,7 @@
       "VersionControl": 10787,
       "Base": "005578:norespawns-homeplate.esp",
       "Position": "1260.5731, 487.02084, 65.78851",
-      "Rotation": "0, -0, 0.8600001"
+      "Rotation": "0, 0, 0.8600001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4559,7 +4553,7 @@
       "VersionControl": 10787,
       "Base": "005578:norespawns-homeplate.esp",
       "Position": "1263.5618, 474.52505, 65.78851",
-      "Rotation": "0, -0, 0.8600001"
+      "Rotation": "0, 0, 0.8600001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4567,7 +4561,7 @@
       "VersionControl": 10787,
       "Base": "005578:norespawns-homeplate.esp",
       "Position": "1269.2499, 464.56714, 65.78851",
-      "Rotation": "0, -0, 0.8600001"
+      "Rotation": "0, 0, 0.8600001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4575,7 +4569,7 @@
       "VersionControl": 10787,
       "Base": "005578:norespawns-homeplate.esp",
       "Position": "1276.7528, 475.1264, 65.78851",
-      "Rotation": "0, -0, 0.8600001"
+      "Rotation": "0, 0, 0.8600001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4583,7 +4577,7 @@
       "VersionControl": 10787,
       "Base": "005578:norespawns-homeplate.esp",
       "Position": "1273.127, 486.23657, 65.78851",
-      "Rotation": "0, -0, 0.8600001"
+      "Rotation": "0, 0, 0.8600001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4607,7 +4601,7 @@
       "VersionControl": 10787,
       "Base": "005578:norespawns-homeplate.esp",
       "Position": "1263.1821, 468.07736, 77.738144",
-      "Rotation": "0, -0, 0.8600001"
+      "Rotation": "0, 0, 0.8600001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4615,7 +4609,7 @@
       "VersionControl": 10787,
       "Base": "005577:norespawns-homeplate.esp",
       "Position": "1323.4078, 472.65915, 64.462",
-      "Rotation": "0, -0, 6.2431855"
+      "Rotation": "0, 0, 6.2431855"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4631,15 +4625,15 @@
         {
           "Unused": "0x000000",
           "Position": "3.1708984, 8.436218, 40.979904",
-          "Rotation": "-0, -9.094947E-13, -9.734409E-11"
+          "Rotation": "0, -9.094947E-13, -9.734409E-11"
         },
         {
           "Unused": "0x000000",
-          "Rotation": "-0, -0, 1.04266206E-07"
+          "Rotation": "0, 0, 1.04266206E-07"
         }
       ],
       "Position": "1549.8828, -475.5796, 66.25239",
-      "Rotation": "0, -0, 6.163186"
+      "Rotation": "0, 0, 6.163186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4647,7 +4641,7 @@
       "VersionControl": 10787,
       "Base": "0302DC:Fallout4.esm",
       "Position": "1088.3375, -632.916, 67.257065",
-      "Rotation": "0, -0, 3.4431875"
+      "Rotation": "0, 0, 3.4431875"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4658,11 +4652,11 @@
         {
           "Unused": "0xB8C395",
           "Position": "0.0029296875, 0.00982666, 1.6656189",
-          "Rotation": "-0, -0, -1.0426622E-06"
+          "Rotation": "0, 0, -1.0426622E-06"
         }
       ],
       "Position": "1063.0219, -596.8976, 112.63012",
-      "Rotation": "0, -0, 1.0599949"
+      "Rotation": "0, 0, 1.0599949"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4673,11 +4667,11 @@
         {
           "Unused": "0x9D0E78",
           "Position": "0.0008544922, 0.0035705566, 1.676712",
-          "Rotation": "-0, -0, 7.447585E-08"
+          "Rotation": "0, 0, 7.447585E-08"
         }
       ],
       "Position": "1080.4131, -598.26624, 112.85967",
-      "Rotation": "0, -0, 0.08000291"
+      "Rotation": "0, 0, 0.08000291"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4688,11 +4682,11 @@
         {
           "Unused": "0xFFFFFF",
           "Position": "0.0009765625, 0.003692627, 1.676712",
-          "Rotation": "-0, -0, -3.872745E-07"
+          "Rotation": "0, 0, -3.872745E-07"
         }
       ],
       "Position": "1071.5394, -601.5617, 112.85967",
-      "Rotation": "0, -0, 0.2800007"
+      "Rotation": "0, 0, 0.2800007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4703,11 +4697,11 @@
         {
           "Unused": "0xFFFFFF",
           "Position": "0.0009765625, 0.003753662, 1.6766968",
-          "Rotation": "-0, -0, 8.937103E-08"
+          "Rotation": "0, 0, 8.937103E-08"
         }
       ],
       "Position": "1063.3903, -598.8687, 141.05806",
-      "Rotation": "0, -0, 0.380003"
+      "Rotation": "0, 0, 0.380003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4718,11 +4712,11 @@
         {
           "Unused": "0xFFFFFF",
           "Position": "0.0009765625, 0.0037231445, 1.6766968",
-          "Rotation": "-0, -0, -3.0162724E-07"
+          "Rotation": "0, 0, -3.0162724E-07"
         }
       ],
       "Position": "1076.3939, -602.6809, 141.05806",
-      "Rotation": "0, -0, 0.010000206"
+      "Rotation": "0, 0, 0.010000206"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4730,7 +4724,7 @@
       "VersionControl": 10787,
       "Base": "005557:norespawns-homeplate.esp",
       "Position": "918.04834, -308.96347, 144.1287",
-      "Rotation": "0, -0, 5.143187"
+      "Rotation": "0, 0, 5.143187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4738,7 +4732,7 @@
       "VersionControl": 10787,
       "Base": "00555A:norespawns-homeplate.esp",
       "Position": "962.40967, -280.05444, 144.69083",
-      "Rotation": "0, -0, 3.1800005"
+      "Rotation": "0, 0, 3.1800005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4746,7 +4740,7 @@
       "VersionControl": 10787,
       "Base": "005566:norespawns-homeplate.esp",
       "Position": "917.83325, -347.9764, 144.12868",
-      "Rotation": "0, -0, 5.9200006"
+      "Rotation": "0, 0, 5.9200006"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4754,7 +4748,7 @@
       "VersionControl": 10787,
       "Base": "005560:norespawns-homeplate.esp",
       "Position": "917.04126, -347.94092, 153.37086",
-      "Rotation": "0, -0, 5.9631863"
+      "Rotation": "0, 0, 5.9631863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4762,7 +4756,7 @@
       "VersionControl": 10787,
       "Base": "005563:norespawns-homeplate.esp",
       "Position": "928.35864, -361.76743, 144.12868",
-      "Rotation": "0, -0, 1.2200005"
+      "Rotation": "0, 0, 1.2200005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4770,7 +4764,7 @@
       "VersionControl": 10787,
       "Base": "005563:norespawns-homeplate.esp",
       "Position": "931.443, -369.6171, 144.12868",
-      "Rotation": "0, -0, 1.36"
+      "Rotation": "0, 0, 1.36"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4778,7 +4772,7 @@
       "VersionControl": 10787,
       "Base": "006555:norespawns-homeplate.esp",
       "Position": "918.0225, -369.4628, 144.12866",
-      "Rotation": "0, -0, 5.3431864"
+      "Rotation": "0, 0, 5.3431864"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4786,7 +4780,7 @@
       "VersionControl": 10787,
       "Base": "005558:norespawns-homeplate.esp",
       "Position": "1051.0599, -234.4968, 144.12868",
-      "Rotation": "0, -0, 4.92"
+      "Rotation": "0, 0, 4.92"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4794,7 +4788,7 @@
       "VersionControl": 10787,
       "Base": "005559:norespawns-homeplate.esp",
       "Position": "1044.4803, -239.86198, 144.12868",
-      "Rotation": "0, -0, 0.24000026"
+      "Rotation": "0, 0, 0.24000026"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4802,7 +4796,7 @@
       "VersionControl": 10787,
       "Base": "00655B:norespawns-homeplate.esp",
       "Position": "1740.321, -147.32944, 65.89032",
-      "Rotation": "0, -0, 2.9600008"
+      "Rotation": "0, 0, 2.9600008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4812,11 +4806,11 @@
       "RagdollData": [
         {
           "Unused": "0xFFFFFF",
-          "Rotation": "-0, -0, 1.1916138E-07"
+          "Rotation": "0, 0, 1.1916138E-07"
         }
       ],
       "Position": "1170.2578, -563.858, 351.5021",
-      "Rotation": "0, -0, 6.003186"
+      "Rotation": "0, 0, 6.003186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4826,11 +4820,11 @@
       "RagdollData": [
         {
           "Unused": "0x9D0E78",
-          "Rotation": "-0, -0, 2.6811313E-07"
+          "Rotation": "0, 0, 2.6811313E-07"
         }
       ],
       "Position": "1213.056, -548.8371, 351.5021",
-      "Rotation": "0, -0, 5.943186"
+      "Rotation": "0, 0, 5.943186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4846,7 +4840,7 @@
       "VersionControl": 10787,
       "Base": "00556E:norespawns-homeplate.esp",
       "Position": "1141.5862, -563.84393, 400.99243",
-      "Rotation": "0, -0, 2.7800012"
+      "Rotation": "0, 0, 2.7800012"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4862,7 +4856,7 @@
       "VersionControl": 10787,
       "Base": "005580:norespawns-homeplate.esp",
       "Position": "1148.3062, -562.5255, 404.614",
-      "Rotation": "0, -0, 4.4400005"
+      "Rotation": "0, 0, 4.4400005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4870,7 +4864,7 @@
       "VersionControl": 10787,
       "Base": "005575:norespawns-homeplate.esp",
       "Position": "1134.95, -549.05743, 400.99243",
-      "Rotation": "0, -0, 4.2831874"
+      "Rotation": "0, 0, 4.2831874"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4878,7 +4872,7 @@
       "VersionControl": 10787,
       "Base": "00559E:norespawns-homeplate.esp",
       "Position": "1141.4015, -540.61224, 400.99243",
-      "Rotation": "0, -0, 4.2400007"
+      "Rotation": "0, 0, 4.2400007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4886,7 +4880,7 @@
       "VersionControl": 10787,
       "Base": "005570:norespawns-homeplate.esp",
       "Position": "1131.8239, -541.6844, 402.00235",
-      "Rotation": "0, -0, 4.723187"
+      "Rotation": "0, 0, 4.723187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4894,7 +4888,7 @@
       "VersionControl": 10787,
       "Base": "0055A0:norespawns-homeplate.esp",
       "Position": "1128.5208, -526.19965, 400.99243",
-      "Rotation": "0, -0, 2.3431892"
+      "Rotation": "0, 0, 2.3431892"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4902,7 +4896,7 @@
       "VersionControl": 10787,
       "Base": "0055A0:norespawns-homeplate.esp",
       "Position": "1135.429, -529.8393, 400.99243",
-      "Rotation": "0, -0, 2.623189"
+      "Rotation": "0, 0, 2.623189"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4910,7 +4904,7 @@
       "VersionControl": 10787,
       "Base": "00559E:norespawns-homeplate.esp",
       "Position": "1141.4015, -540.61224, 404.11282",
-      "Rotation": "0, -0, 4.4400005"
+      "Rotation": "0, 0, 4.4400005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4918,7 +4912,7 @@
       "VersionControl": 10787,
       "Base": "005571:norespawns-homeplate.esp",
       "Position": "1128.4198, -533.69995, 400.99243",
-      "Rotation": "0, -0, 4.323189"
+      "Rotation": "0, 0, 4.323189"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4926,7 +4920,7 @@
       "VersionControl": 10787,
       "Base": "00559F:norespawns-homeplate.esp",
       "Position": "1131.5895, -518.956, 400.99243",
-      "Rotation": "0, -0, 2.6800003"
+      "Rotation": "0, 0, 2.6800003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4943,7 +4937,7 @@
       "VersionControl": 10787,
       "Base": "22B6A5:Fallout4.esm",
       "Position": "1728.2797, 772.9963, 202.27449",
-      "Rotation": "0, -0, 1.5800008"
+      "Rotation": "0, 0, 1.5800008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -4981,7 +4975,7 @@
       "VersionControl": 10787,
       "Base": "004E38:Fallout4.esm",
       "Position": "1520.1143, 542.11755, 387.94135",
-      "Rotation": "0, -0, 4.623189"
+      "Rotation": "0, 0, 4.623189"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5024,11 +5018,11 @@
       "RagdollData": [
         {
           "Unused": "0x000000",
-          "Rotation": "-0, -0, -7.447586E-07"
+          "Rotation": "0, 0, -7.447586E-07"
         }
       ],
       "Position": "1227.0852, 575.65344, 64.46199",
-      "Rotation": "0, -0, 0.7399999"
+      "Rotation": "0, 0, 0.7399999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5120,7 +5114,7 @@
       "VersionControl": 10787,
       "Base": "005586:norespawns-homeplate.esp",
       "Position": "1062.6295, -315.72784, 437.7026",
-      "Rotation": "0, -0, 0.6000001"
+      "Rotation": "0, 0, 0.6000001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5128,7 +5122,7 @@
       "VersionControl": 10787,
       "Base": "005586:norespawns-homeplate.esp",
       "Position": "1077.9935, -311.005, 437.7026",
-      "Rotation": "0, -0, 1.7200003"
+      "Rotation": "0, 0, 1.7200003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5136,7 +5130,7 @@
       "VersionControl": 10787,
       "Base": "005583:norespawns-homeplate.esp",
       "Position": "1073.1294, -294.0184, 437.7026",
-      "Rotation": "0, -0, 4.76"
+      "Rotation": "0, 0, 4.76"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5144,7 +5138,7 @@
       "VersionControl": 10787,
       "Base": "00555D:norespawns-homeplate.esp",
       "Position": "1046.5077, -288.5713, 437.7026",
-      "Rotation": "0, -0, 0.8"
+      "Rotation": "0, 0, 0.8"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5152,7 +5146,7 @@
       "VersionControl": 10787,
       "Base": "005553:norespawns-homeplate.esp",
       "Position": "1050.7236, -293.23404, 405.7026",
-      "Rotation": "0, -0, 1.4400002"
+      "Rotation": "0, 0, 1.4400002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5160,7 +5154,7 @@
       "VersionControl": 10787,
       "Base": "005572:norespawns-homeplate.esp",
       "Position": "1052.5885, -306.47308, 437.7026",
-      "Rotation": "0, -0, 3.2200007"
+      "Rotation": "0, 0, 3.2200007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5168,7 +5162,7 @@
       "VersionControl": 10787,
       "Base": "005579:norespawns-homeplate.esp",
       "Position": "1118.2548, -486.79578, 400.99243",
-      "Rotation": "0, -0, 4.4031863"
+      "Rotation": "0, 0, 4.4031863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5179,11 +5173,11 @@
         {
           "Unused": "0x9D0E78",
           "Position": "0.0008544922, 0.0037231445, 1.6766968",
-          "Rotation": "-0, -0, -3.8727453E-07"
+          "Rotation": "0, 0, -3.8727453E-07"
         }
       ],
       "Position": "1109.843, -473.8076, 399.564",
-      "Rotation": "0, -0, 0.9400006"
+      "Rotation": "0, 0, 0.9400006"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5194,11 +5188,11 @@
         {
           "Unused": "0xFFFFFF",
           "Position": "0.003112793, 0.009765625, 1.6655884",
-          "Rotation": "-0, -0, 1.4001465E-06"
+          "Rotation": "0, 0, 1.4001465E-06"
         }
       ],
       "Position": "1104.7699, -464.9752, 399.4517",
-      "Rotation": "0, -0, 4.42"
+      "Rotation": "0, 0, 4.42"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5206,7 +5200,7 @@
       "VersionControl": 10787,
       "Base": "005580:norespawns-homeplate.esp",
       "Position": "1112.4395, -459.85764, 400.88837",
-      "Rotation": "-0.03999996, -0, 1.1200005"
+      "Rotation": "-0.03999996, 0, 1.1200005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5228,7 +5222,7 @@
       "VersionControl": 10787,
       "Base": "0065B5:norespawns-homeplate.esp",
       "Position": "1117.7759, -473.43484, 400.99243",
-      "Rotation": "0, -0, 1.4000002"
+      "Rotation": "0, 0, 1.4000002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5236,7 +5230,7 @@
       "VersionControl": 10787,
       "Base": "0065BA:norespawns-homeplate.esp",
       "Position": "1336.5966, -535.6828, 366.89542",
-      "Rotation": "0, -0, 4.683187"
+      "Rotation": "0, 0, 4.683187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5256,11 +5250,11 @@
         {
           "Unused": "0xFFFFFF",
           "Position": "0.0010986328, 0.003540039, 1.6766968",
-          "Rotation": "-0, -0, 6.553876E-07"
+          "Rotation": "0, 0, 6.553876E-07"
         }
       ],
       "Position": "1343.2526, -546.97687, 365.67798",
-      "Rotation": "0, -0, 5.583188"
+      "Rotation": "0, 0, 5.583188"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5268,7 +5262,7 @@
       "VersionControl": 10787,
       "Base": "00558B:norespawns-homeplate.esp",
       "Position": "1334.3488, -542.1652, 368.12595",
-      "Rotation": "-1.5707959, -0, 0"
+      "Rotation": "-1.5707959, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5276,7 +5270,7 @@
       "VersionControl": 10787,
       "Base": "004E3D:Fallout4.esm",
       "Position": "1218.8788, -284.11572, 558.2193",
-      "Rotation": "0, -0, 1.3107978"
+      "Rotation": "0, 0, 1.3107978"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5307,7 +5301,7 @@
       "Base": "0065C7:norespawns-homeplate.esp",
       "Scale": 0.77,
       "Position": "1383.455, -519.7265, 346.73438",
-      "Rotation": "0, -0, 2.7000012"
+      "Rotation": "0, 0, 2.7000012"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5315,7 +5309,7 @@
       "VersionControl": 10787,
       "Base": "0065C9:norespawns-homeplate.esp",
       "Position": "1391.0547, -272.17084, 364.91357",
-      "Rotation": "0, -0, 4.2831874"
+      "Rotation": "0, 0, 4.2831874"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5323,7 +5317,7 @@
       "VersionControl": 10787,
       "Base": "00556D:norespawns-homeplate.esp",
       "Position": "1424.986, -518.18555, 345.96634",
-      "Rotation": "0, -0, 6.0231857"
+      "Rotation": "0, 0, 6.0231857"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5331,7 +5325,7 @@
       "VersionControl": 10787,
       "Base": "0065CF:norespawns-homeplate.esp",
       "Position": "1387.5321, -294.07132, 365.312",
-      "Rotation": "0, -0, 4.2631874"
+      "Rotation": "0, 0, 4.2631874"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5362,7 +5356,7 @@
       "VersionControl": 10787,
       "Base": "0065D7:norespawns-homeplate.esp",
       "Position": "1054.5305, 1047.2479, 120.55278",
-      "Rotation": "0, -0, 0.7600007"
+      "Rotation": "0, 0, 0.7600007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5370,7 +5364,7 @@
       "VersionControl": 10787,
       "Base": "0065D8:norespawns-homeplate.esp",
       "Position": "1077.8292, 1073.486, 119.54098",
-      "Rotation": "0, -0, 4.3400006"
+      "Rotation": "0, 0, 4.3400006"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5385,7 +5379,7 @@
       "VersionControl": 10787,
       "Base": "005569:norespawns-homeplate.esp",
       "Position": "1095.2015, 1063.6119, 121.07836",
-      "Rotation": "0, -0, 0.7000001"
+      "Rotation": "0, 0, 0.7000001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5393,7 +5387,7 @@
       "VersionControl": 10787,
       "Base": "005542:norespawns-homeplate.esp",
       "Position": "1046.0929, 1062.3402, 123.490524",
-      "Rotation": "0, -0, 1.08"
+      "Rotation": "0, 0, 1.08"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5401,7 +5395,7 @@
       "VersionControl": 10787,
       "Base": "005552:norespawns-homeplate.esp",
       "Position": "1051.6298, 1068.665, 120.90587",
-      "Rotation": "0, -0, 3.3400002"
+      "Rotation": "0, 0, 3.3400002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5426,11 +5420,11 @@
       "RagdollData": [
         {
           "Unused": "0x9D0E78",
-          "Rotation": "-0, -0, 1.6012318E-06"
+          "Rotation": "0, 0, 1.6012318E-06"
         }
       ],
       "Position": "1028.3048, 1051.6809, 120.39655",
-      "Rotation": "0, -0, 4.666991"
+      "Rotation": "0, 0, 4.666991"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5450,7 +5444,7 @@
       "Base": "0BF838:Fallout4.esm",
       "Scale": 0.76,
       "Position": "1646.8221, 1081.2388, 156.42033",
-      "Rotation": "0, -0, 1.1000004"
+      "Rotation": "0, 0, 1.1000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5458,7 +5452,7 @@
       "VersionControl": 10787,
       "Base": "0065F4:norespawns-homeplate.esp",
       "Position": "1594.7382, 1172.5463, 246.53935",
-      "Rotation": "0, -0, 2.4000003"
+      "Rotation": "0, 0, 2.4000003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5466,7 +5460,7 @@
       "VersionControl": 10787,
       "Base": "0065F4:norespawns-homeplate.esp",
       "Position": "1068.5653, -280.3366, 437.7026",
-      "Rotation": "0, -0, 2.0200002"
+      "Rotation": "0, 0, 2.0200002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5474,7 +5468,7 @@
       "VersionControl": 10787,
       "Base": "0065F4:norespawns-homeplate.esp",
       "Position": "965.0974, 1011.89905, 120.46153",
-      "Rotation": "0, -0, 0.08000088"
+      "Rotation": "0, 0, 0.08000088"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5482,7 +5476,7 @@
       "VersionControl": 10787,
       "Base": "0065F8:norespawns-homeplate.esp",
       "Position": "1591.8805, 1173.8424, 220.3303",
-      "Rotation": "0, -0, 1.0999999"
+      "Rotation": "0, 0, 1.0999999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5490,7 +5484,7 @@
       "VersionControl": 10787,
       "Base": "0065F8:norespawns-homeplate.esp",
       "Position": "1595.0651, 1168.0627, 220.3303",
-      "Rotation": "0, -0, 0.8400003"
+      "Rotation": "0, 0, 0.8400003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5498,7 +5492,7 @@
       "VersionControl": 10787,
       "Base": "0065F8:norespawns-homeplate.esp",
       "Position": "1593.5685, 1171.1306, 227.1069",
-      "Rotation": "0, -0, 1.1400003"
+      "Rotation": "0, 0, 1.1400003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5506,7 +5500,7 @@
       "VersionControl": 10787,
       "Base": "0065FE:norespawns-homeplate.esp",
       "Position": "1598.6326, 1160.5154, 220.3303",
-      "Rotation": "0, -0, 1.1600007"
+      "Rotation": "0, 0, 1.1600007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5514,7 +5508,7 @@
       "VersionControl": 10787,
       "Base": "0065FE:norespawns-homeplate.esp",
       "Position": "1601.2113, 1154.7175, 220.3303",
-      "Rotation": "0, -0, 1.1600007"
+      "Rotation": "0, 0, 1.1600007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5522,7 +5516,7 @@
       "VersionControl": 10787,
       "Base": "0065FE:norespawns-homeplate.esp",
       "Position": "1603.6305, 1148.6509, 220.3303",
-      "Rotation": "0, -0, 1.4000007"
+      "Rotation": "0, 0, 1.4000007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5530,7 +5524,7 @@
       "VersionControl": 10787,
       "Base": "005552:norespawns-homeplate.esp",
       "Position": "1613.5326, 1133.566, 220.3303",
-      "Rotation": "0, -0, 0.22000065"
+      "Rotation": "0, 0, 0.22000065"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5538,7 +5532,7 @@
       "VersionControl": 10787,
       "Base": "005545:norespawns-homeplate.esp",
       "Position": "1617.4373, 1127.5752, 220.3303",
-      "Rotation": "0, -0, 5.8431864"
+      "Rotation": "0, 0, 5.8431864"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5546,7 +5540,7 @@
       "VersionControl": 10787,
       "Base": "0065EB:norespawns-homeplate.esp",
       "Position": "1609.6152, 1141.061, 220.3303",
-      "Rotation": "0, -0, 2.0400012"
+      "Rotation": "0, 0, 2.0400012"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5575,7 +5569,7 @@
       "VersionControl": 10787,
       "Base": "006603:norespawns-homeplate.esp",
       "Position": "1603.5984, 1154.2948, 246.53934",
-      "Rotation": "0, -0, 5.803186"
+      "Rotation": "0, 0, 5.803186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5583,7 +5577,7 @@
       "VersionControl": 10787,
       "Base": "005598:norespawns-homeplate.esp",
       "Position": "1079.3044, 1081.2812, 170.72253",
-      "Rotation": "0, -0, 5.883187"
+      "Rotation": "0, 0, 5.883187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5600,7 +5594,7 @@
       "Base": "005553:norespawns-homeplate.esp",
       "Scale": 0.82,
       "Position": "1108.8279, 1093.7294, 200.52217",
-      "Rotation": "0, -0, 5.683187"
+      "Rotation": "0, 0, 5.683187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5610,11 +5604,11 @@
       "RagdollData": [
         {
           "Unused": "0xAEC395",
-          "Rotation": "-0, -0, -1.1171383E-06"
+          "Rotation": "0, 0, -1.1171383E-06"
         }
       ],
       "Position": "1069.5774, -337.92075, 405.7026",
-      "Rotation": "0, -0, 1.4000001"
+      "Rotation": "0, 0, 1.4000001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5623,7 +5617,7 @@
       "Base": "00555E:norespawns-homeplate.esp",
       "Scale": 0.85999995,
       "Position": "1418.9066, -498.72852, 345.98196",
-      "Rotation": "0, -0, 3.440001"
+      "Rotation": "0, 0, 3.440001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5638,7 +5632,7 @@
       "VersionControl": 10787,
       "Base": "1EBACE:Fallout4.esm",
       "Position": "1138.2681, 1106.6228, 144.73222",
-      "Rotation": "0, -0, 0.82000023"
+      "Rotation": "0, 0, 0.82000023"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5646,7 +5640,7 @@
       "VersionControl": 10787,
       "Base": "00661B:norespawns-homeplate.esp",
       "Position": "1116.7673, 1084.8372, 120.60586",
-      "Rotation": "0, -0, 3.4200003"
+      "Rotation": "0, 0, 3.4200003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5662,7 +5656,7 @@
       "Base": "005551:norespawns-homeplate.esp",
       "Scale": 0.68,
       "Position": "1084.0312, 1069.0671, 201.05505",
-      "Rotation": "0, -0, 1.3000005"
+      "Rotation": "0, 0, 1.3000005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5671,7 +5665,7 @@
       "Base": "005568:norespawns-homeplate.esp",
       "Scale": 0.84,
       "Position": "1071.5396, 1078.135, 199.86511",
-      "Rotation": "0, -0, 0.3000032"
+      "Rotation": "0, 0, 0.3000032"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5679,7 +5673,7 @@
       "VersionControl": 10787,
       "Base": "0065EB:norespawns-homeplate.esp",
       "Position": "1079.3802, 1087.6119, 201.05846",
-      "Rotation": "0, -0, 0.5800002"
+      "Rotation": "0, 0, 0.5800002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5703,7 +5697,7 @@
       "Base": "00558D:norespawns-homeplate.esp",
       "Scale": 0.65999997,
       "Position": "1090.6077, 1095.5807, 200.89742",
-      "Rotation": "0, -0, 5.883187"
+      "Rotation": "0, 0, 5.883187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5719,7 +5713,7 @@
       "VersionControl": 10787,
       "Base": "214007:Fallout4.esm",
       "Position": "1207.189, 1138.5493, 140.38173",
-      "Rotation": "0, -0, 0.29999995"
+      "Rotation": "0, 0, 0.29999995"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5735,7 +5729,7 @@
       "VersionControl": 10787,
       "Base": "0065FE:norespawns-homeplate.esp",
       "Position": "1082.4073, 654.78925, 140.022",
-      "Rotation": "0, -0, 1.1600007"
+      "Rotation": "0, 0, 1.1600007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5743,7 +5737,7 @@
       "VersionControl": 10787,
       "Base": "006603:norespawns-homeplate.esp",
       "Position": "1119.0281, 643.38055, 121.61016",
-      "Rotation": "0, -0, 1.280001"
+      "Rotation": "0, 0, 1.280001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5751,7 +5745,7 @@
       "VersionControl": 10787,
       "Base": "0065F4:norespawns-homeplate.esp",
       "Position": "1069.8575, 673.90393, 122.14371",
-      "Rotation": "0, -0, 4.803187"
+      "Rotation": "0, 0, 4.803187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5759,7 +5753,7 @@
       "VersionControl": 10787,
       "Base": "23132F:Fallout4.esm",
       "Position": "1112.6306, 575.0791, 177.20015",
-      "Rotation": "0, -0, 1.0600013"
+      "Rotation": "0, 0, 1.0600013"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5767,7 +5761,7 @@
       "VersionControl": 10787,
       "Base": "006638:norespawns-homeplate.esp",
       "Position": "1113.9677, 568.0118, 64.462",
-      "Rotation": "0, -0, 0.7600008"
+      "Rotation": "0, 0, 0.7600008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5775,7 +5769,7 @@
       "VersionControl": 10787,
       "Base": "1C9D60:Fallout4.esm",
       "Position": "1342.9785, 463.03568, 64.462006",
-      "Rotation": "0, -0, 4.043187"
+      "Rotation": "0, 0, 4.043187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5783,7 +5777,7 @@
       "VersionControl": 10787,
       "Base": "1C9101:Fallout4.esm",
       "Position": "1085.675, 561.1668, 69.22156",
-      "Rotation": "0, -0, 4.3600006"
+      "Rotation": "0, 0, 4.3600006"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5791,7 +5785,7 @@
       "VersionControl": 10787,
       "Base": "249EAC:Fallout4.esm",
       "Position": "1169.0753, 450.0177, 192.1848",
-      "Rotation": "0, -0, 3.14"
+      "Rotation": "0, 0, 3.14"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5799,7 +5793,7 @@
       "VersionControl": 10787,
       "Base": "0BF839:Fallout4.esm",
       "Position": "1295.3298, 448.8178, 141.99185",
-      "Rotation": "0, -0, 3.1400003"
+      "Rotation": "0, 0, 3.1400003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5808,7 +5802,7 @@
       "Base": "0BF835:Fallout4.esm",
       "Scale": 0.62,
       "Position": "1258.5059, 449.37112, 122.50006",
-      "Rotation": "0, -0, 3.1400008"
+      "Rotation": "0, 0, 3.1400008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5816,7 +5810,7 @@
       "VersionControl": 10787,
       "Base": "004E3D:Fallout4.esm",
       "Position": "1060.1661, -338.05978, 302.52954",
-      "Rotation": "0, -0, 1.2200004"
+      "Rotation": "0, 0, 1.2200004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5847,7 +5841,7 @@
       "Base": "23AE14:Fallout4.esm",
       "Scale": 0.76,
       "Position": "941.39386, -460.29578, 183.54404",
-      "Rotation": "0, -0, 5.9231873"
+      "Rotation": "0, 0, 5.9231873"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5855,7 +5849,7 @@
       "VersionControl": 10787,
       "Base": "006DE8:norespawns-homeplate.esp",
       "Position": "955.9143, -481.08694, 184.22128",
-      "Rotation": "0, -0, 2.1631892"
+      "Rotation": "0, 0, 2.1631892"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5863,7 +5857,7 @@
       "VersionControl": 10787,
       "Base": "006DE8:norespawns-homeplate.esp",
       "Position": "953.3401, -473.26987, 184.22128",
-      "Rotation": "0, -0, 2.1631892"
+      "Rotation": "0, 0, 2.1631892"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5871,7 +5865,7 @@
       "VersionControl": 10787,
       "Base": "006DE8:norespawns-homeplate.esp",
       "Position": "956.5785, -476.86014, 191.87227",
-      "Rotation": "0, -0, 2.1631892"
+      "Rotation": "0, 0, 2.1631892"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5879,7 +5873,7 @@
       "VersionControl": 10787,
       "Base": "006DE8:norespawns-homeplate.esp",
       "Position": "960.21533, -475.3155, 184.22128",
-      "Rotation": "0, -0, 2.1631892"
+      "Rotation": "0, 0, 2.1631892"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5887,7 +5881,7 @@
       "VersionControl": 10787,
       "Base": "006DED:norespawns-homeplate.esp",
       "Position": "947.9673, -462.78772, 184.22128",
-      "Rotation": "0, -0, 5.9631863"
+      "Rotation": "0, 0, 5.9631863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5895,7 +5889,7 @@
       "VersionControl": 10787,
       "Base": "006DED:norespawns-homeplate.esp",
       "Position": "952.76764, -460.70612, 184.22128",
-      "Rotation": "0, -0, 5.8831863"
+      "Rotation": "0, 0, 5.8831863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5903,7 +5897,7 @@
       "VersionControl": 10787,
       "Base": "006DF0:norespawns-homeplate.esp",
       "Position": "1013.69, -555.9355, 148.34827",
-      "Rotation": "0, -0, 0.38000092"
+      "Rotation": "0, 0, 0.38000092"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5911,7 +5905,7 @@
       "VersionControl": 10787,
       "Base": "005574:norespawns-homeplate.esp",
       "Position": "941.89185, -446.0564, 184.22128",
-      "Rotation": "0, -0, 2.7800007"
+      "Rotation": "0, 0, 2.7800007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5919,7 +5913,7 @@
       "VersionControl": 10787,
       "Base": "005574:norespawns-homeplate.esp",
       "Position": "947.1113, -444.01834, 184.22128",
-      "Rotation": "0, -0, 2.7400007"
+      "Rotation": "0, 0, 2.7400007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5927,7 +5921,7 @@
       "VersionControl": 10787,
       "Base": "006DF5:norespawns-homeplate.esp",
       "Position": "936.81964, -432.2472, 184.22128",
-      "Rotation": "0, -0, 2.6400008"
+      "Rotation": "0, 0, 2.6400008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5935,7 +5929,7 @@
       "VersionControl": 10787,
       "Base": "006DF5:norespawns-homeplate.esp",
       "Position": "941.42, -429.02988, 184.22128",
-      "Rotation": "0, -0, 2.6400008"
+      "Rotation": "0, 0, 2.6400008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5943,7 +5937,7 @@
       "VersionControl": 10787,
       "Base": "006DF8:norespawns-homeplate.esp",
       "Position": "931.0454, -420.36465, 184.22128",
-      "Rotation": "0, -0, 1.2400002"
+      "Rotation": "0, 0, 1.2400002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5951,7 +5945,7 @@
       "VersionControl": 10787,
       "Base": "006DF8:norespawns-homeplate.esp",
       "Position": "937.82825, -417.7279, 184.22128",
-      "Rotation": "0, -0, 1.2200001"
+      "Rotation": "0, 0, 1.2200001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5959,7 +5953,7 @@
       "VersionControl": 10787,
       "Base": "006DF8:norespawns-homeplate.esp",
       "Position": "934.8122, -418.89273, 193.41505",
-      "Rotation": "0, -0, 1.2200001"
+      "Rotation": "0, 0, 1.2200001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5967,7 +5961,7 @@
       "VersionControl": 10787,
       "Base": "006DE4:norespawns-homeplate.esp",
       "Position": "930.7177, -387.1435, 144.12868",
-      "Rotation": "0, -0, 6.003186"
+      "Rotation": "0, 0, 6.003186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5975,7 +5969,7 @@
       "VersionControl": 10787,
       "Base": "006DFC:norespawns-homeplate.esp",
       "Position": "962.8079, -492.09888, 184.22128",
-      "Rotation": "0, -0, 5.7231865"
+      "Rotation": "0, 0, 5.7231865"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5983,7 +5977,7 @@
       "VersionControl": 10787,
       "Base": "006DFC:norespawns-homeplate.esp",
       "Position": "962.8113, -491.61792, 193.72977",
-      "Rotation": "0, -0, 6.0400014"
+      "Rotation": "0, 0, 6.0400014"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5991,7 +5985,7 @@
       "VersionControl": 10787,
       "Base": "006E00:norespawns-homeplate.esp",
       "Position": "962.8405, -474.56934, 144.12868",
-      "Rotation": "0, -0, 1.0400001"
+      "Rotation": "0, 0, 1.0400001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5999,7 +5993,7 @@
       "VersionControl": 10787,
       "Base": "006DF0:norespawns-homeplate.esp",
       "Position": "1009.95605, -549.61127, 148.34827",
-      "Rotation": "0, -0, 0.30000103"
+      "Rotation": "0, 0, 0.30000103"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6007,7 +6001,7 @@
       "VersionControl": 10787,
       "Base": "006DF0:norespawns-homeplate.esp",
       "Position": "1018.223, -549.5752, 148.34827",
-      "Rotation": "0, -0, 0.30000103"
+      "Rotation": "0, 0, 0.30000103"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6015,7 +6009,7 @@
       "VersionControl": 10787,
       "Base": "006DF0:norespawns-homeplate.esp",
       "Position": "1014.87, -543.0586, 148.34827",
-      "Rotation": "0, -0, 0.30000103"
+      "Rotation": "0, 0, 0.30000103"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6023,7 +6017,7 @@
       "VersionControl": 10787,
       "Base": "006DF0:norespawns-homeplate.esp",
       "Position": "1025.5874, -551.7098, 148.34827",
-      "Rotation": "0, -0, 6.243187"
+      "Rotation": "0, 0, 6.243187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6031,7 +6025,7 @@
       "VersionControl": 10787,
       "Base": "006DF0:norespawns-homeplate.esp",
       "Position": "1023.30255, -544.8908, 148.34827",
-      "Rotation": "0, -0, 0.30000103"
+      "Rotation": "0, 0, 0.30000103"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6063,7 +6057,7 @@
       "VersionControl": 10787,
       "Base": "006E07:norespawns-homeplate.esp",
       "Position": "1003.41486, -514.0444, 156.23256",
-      "Rotation": "0, -0, 1.4200001"
+      "Rotation": "0, 0, 1.4200001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6071,7 +6065,7 @@
       "VersionControl": 10787,
       "Base": "005580:norespawns-homeplate.esp",
       "Position": "1033.2653, -281.80817, 144.12868",
-      "Rotation": "0, -0, 6.0231857"
+      "Rotation": "0, 0, 6.0231857"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6079,7 +6073,7 @@
       "VersionControl": 10787,
       "Base": "006E0E:norespawns-homeplate.esp",
       "Position": "973.92957, 991.31323, 120.41263",
-      "Rotation": "0, -0, 1.8200011"
+      "Rotation": "0, 0, 1.8200011"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6087,7 +6081,7 @@
       "VersionControl": 10787,
       "Base": "006E0E:norespawns-homeplate.esp",
       "Position": "979.1165, 1033.8076, 207.88654",
-      "Rotation": "0, -0, 4.0200005"
+      "Rotation": "0, 0, 4.0200005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6095,7 +6089,7 @@
       "VersionControl": 10787,
       "Base": "004E3D:Fallout4.esm",
       "Position": "1415.8325, 56.99476, 318.28412",
-      "Rotation": "0, -0, 6.0631857"
+      "Rotation": "0, 0, 6.0631857"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6125,7 +6119,7 @@
       "VersionControl": 10787,
       "Base": "005580:norespawns-homeplate.esp",
       "Position": "1367.5452, 159.78717, 115.40351",
-      "Rotation": "0, -0, 5.4231863"
+      "Rotation": "0, 0, 5.4231863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6133,7 +6127,7 @@
       "VersionControl": 10787,
       "Base": "0055A0:norespawns-homeplate.esp",
       "Position": "1366.6838, 147.41415, 115.40351",
-      "Rotation": "0, -0, 3.2231884"
+      "Rotation": "0, 0, 3.2231884"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6143,11 +6137,11 @@
       "RagdollData": [
         {
           "Unused": "0x82E29A",
-          "Rotation": "-0, -0, -1.3256705E-06"
+          "Rotation": "0, 0, -1.3256705E-06"
         }
       ],
       "Position": "1063.487, -314.76968, 405.7026",
-      "Rotation": "0, -0, 1.3600011"
+      "Rotation": "0, 0, 1.3600011"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6155,7 +6149,7 @@
       "VersionControl": 10787,
       "Base": "0065C7:norespawns-homeplate.esp",
       "Position": "1691.5962, 560.3611, 235.18845",
-      "Rotation": "0, -0, 1.6200031"
+      "Rotation": "0, 0, 1.6200031"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6178,7 +6172,7 @@
       "VersionControl": 10787,
       "Base": "006E23:norespawns-homeplate.esp",
       "Position": "1015.9003, -531.08813, 95.695526",
-      "Rotation": "0, -0, 0.84"
+      "Rotation": "0, 0, 0.84"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6186,7 +6180,7 @@
       "VersionControl": 10787,
       "Base": "006E23:norespawns-homeplate.esp",
       "Position": "1012.0614, -539.04285, 95.695526",
-      "Rotation": "0, -0, 0.84"
+      "Rotation": "0, 0, 0.84"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6194,7 +6188,7 @@
       "VersionControl": 10787,
       "Base": "006E23:norespawns-homeplate.esp",
       "Position": "1018.8549, -539.47205, 95.695526",
-      "Rotation": "0, -0, 0.84"
+      "Rotation": "0, 0, 0.84"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6202,7 +6196,7 @@
       "VersionControl": 10787,
       "Base": "006E23:norespawns-homeplate.esp",
       "Position": "1022.268, -548.71124, 95.695526",
-      "Rotation": "0, -0, 0.84"
+      "Rotation": "0, 0, 0.84"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6210,7 +6204,7 @@
       "VersionControl": 10787,
       "Base": "006E23:norespawns-homeplate.esp",
       "Position": "1017.85925, -542.2786, 100.39996",
-      "Rotation": "0, -0, 0.5000009"
+      "Rotation": "0, 0, 0.5000009"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6218,7 +6212,7 @@
       "VersionControl": 10787,
       "Base": "006E23:norespawns-homeplate.esp",
       "Position": "1013.31854, -534.888, 100.39996",
-      "Rotation": "0, -0, 1.1000009"
+      "Rotation": "0, 0, 1.1000009"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6226,7 +6220,7 @@
       "VersionControl": 10787,
       "Base": "006E23:norespawns-homeplate.esp",
       "Position": "1016.59607, -550.38403, 95.695526",
-      "Rotation": "0, -0, 2.02"
+      "Rotation": "0, 0, 2.02"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6234,7 +6228,7 @@
       "VersionControl": 10787,
       "Base": "006E23:norespawns-homeplate.esp",
       "Position": "1014.921, -526.5, 100.39996",
-      "Rotation": "0, -0, 1.1000009"
+      "Rotation": "0, 0, 1.1000009"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6287,7 +6281,7 @@
       "Base": "006E35:norespawns-homeplate.esp",
       "Scale": 0.7,
       "Position": "1009.18695, -539.8697, 121.16426",
-      "Rotation": "0, -0, 0.8200004"
+      "Rotation": "0, 0, 0.8200004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6296,7 +6290,7 @@
       "Base": "006E37:norespawns-homeplate.esp",
       "Scale": 0.69,
       "Position": "1010.3936, -517.12195, 121.67967",
-      "Rotation": "0, -0, 1.1600001"
+      "Rotation": "0, 0, 1.1600001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6331,7 +6325,7 @@
       "VersionControl": 10787,
       "Base": "006E3D:norespawns-homeplate.esp",
       "Position": "1022.20984, -542.5521, 120.73799",
-      "Rotation": "0, -0, 1.4"
+      "Rotation": "0, 0, 1.4"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6339,7 +6333,7 @@
       "VersionControl": 10787,
       "Base": "006E3D:norespawns-homeplate.esp",
       "Position": "1024.805, -541.449, 120.73799",
-      "Rotation": "0, -0, 1.4"
+      "Rotation": "0, 0, 1.4"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6347,7 +6341,7 @@
       "VersionControl": 10787,
       "Base": "006E3D:norespawns-homeplate.esp",
       "Position": "1023.5161, -542.5943, 122.305954",
-      "Rotation": "0, -0, 1.4"
+      "Rotation": "0, 0, 1.4"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6384,7 +6378,7 @@
       "Base": "0065BC:norespawns-homeplate.esp",
       "Scale": 0.87,
       "Position": "1044.0548, -249.56322, 155.93307",
-      "Rotation": "-1.1999978, -0, 0"
+      "Rotation": "-1.1999978, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6428,7 +6422,7 @@
       "Base": "006E4B:norespawns-homeplate.esp",
       "Scale": 0.61,
       "Position": "928.25397, -363.8351, 150.09088",
-      "Rotation": "1.0800005, -0, 0"
+      "Rotation": "1.0800005, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6443,7 +6437,7 @@
       "VersionControl": 10787,
       "Base": "006E4F:norespawns-homeplate.esp",
       "Position": "936.1432, -403.89526, 146.5261",
-      "Rotation": "0.20000005, -0, 0"
+      "Rotation": "0.20000005, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6451,7 +6445,7 @@
       "VersionControl": 10787,
       "Base": "0AEF5A:Fallout4.esm",
       "Position": "1099.5055, -409.63034, 67.257095",
-      "Rotation": "0, -0, 5.903186"
+      "Rotation": "0, 0, 5.903186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6459,7 +6453,7 @@
       "VersionControl": 10787,
       "Base": "006E56:norespawns-homeplate.esp",
       "Position": "993.8308, -498.0607, 144.12868",
-      "Rotation": "0, -0, 0.8000001"
+      "Rotation": "0, 0, 0.8000001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6467,7 +6461,7 @@
       "VersionControl": 10787,
       "Base": "006E58:norespawns-homeplate.esp",
       "Position": "1020.03485, -516.3761, 227.69211",
-      "Rotation": "0, -0, 4.7200007"
+      "Rotation": "0, 0, 4.7200007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6475,7 +6469,7 @@
       "VersionControl": 10787,
       "Base": "006E5B:norespawns-homeplate.esp",
       "Position": "991.0712, -470.41092, 144.12866",
-      "Rotation": "0, -0, 4.180001"
+      "Rotation": "0, 0, 4.180001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6491,7 +6485,7 @@
       "VersionControl": 10787,
       "Base": "023C3A:Fallout4.esm",
       "Position": "1015.7423, -529.3797, 227.6868",
-      "Rotation": "0, -0, 5.4631863"
+      "Rotation": "0, 0, 5.4631863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6513,7 +6507,7 @@
       "VersionControl": 10787,
       "Base": "01F441:Fallout4.esm",
       "Position": "1355.0817, 285.3405, 64.462006",
-      "Rotation": "0, -0, 3.083188"
+      "Rotation": "0, 0, 3.083188"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6521,7 +6515,7 @@
       "VersionControl": 10787,
       "Base": "00557F:norespawns-homeplate.esp",
       "Position": "1366.9023, 209.92674, 67.32101",
-      "Rotation": "0, -0, 0.52000004"
+      "Rotation": "0, 0, 0.52000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6560,11 +6554,11 @@
       "RagdollData": [
         {
           "Unused": "0xC5B9A1",
-          "Rotation": "-0, -0, -4.394077E-07"
+          "Rotation": "0, 0, -4.394077E-07"
         }
       ],
       "Position": "1351.1167, 273.16565, 123.462006",
-      "Rotation": "0, -0, 1.5000031"
+      "Rotation": "0, 0, 1.5000031"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6609,7 +6603,7 @@
       "Base": "054CAD:Fallout4.esm",
       "Scale": 0.11,
       "Position": "1358.8695, 251.70856, 169.4562",
-      "Rotation": "0, -0, 0.3800019"
+      "Rotation": "0, 0, 0.3800019"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6618,7 +6612,7 @@
       "Base": "006E6F:norespawns-homeplate.esp",
       "Scale": 0.08,
       "Position": "1350.4924, 315.4205, 145.87585",
-      "Rotation": "0, -0, 4.3400006"
+      "Rotation": "0, 0, 4.3400006"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6635,7 +6629,7 @@
       "VersionControl": 10787,
       "Base": "005554:norespawns-homeplate.esp",
       "Position": "1348.7556, 315.41174, 169.462",
-      "Rotation": "0, -0, 4.6631866"
+      "Rotation": "0, 0, 4.6631866"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6644,7 +6638,7 @@
       "Base": "0C9A84:Fallout4.esm",
       "Scale": 0.75,
       "Position": "1348.4055, 289.97775, 155.95613",
-      "Rotation": "0, -0, 4.643189"
+      "Rotation": "0, 0, 4.643189"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6653,7 +6647,7 @@
       "Base": "0C9A83:Fallout4.esm",
       "Scale": 0.65999997,
       "Position": "1350.1531, 294.43762, 132.59421",
-      "Rotation": "0, -0, 4.620001"
+      "Rotation": "0, 0, 4.620001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6678,7 +6672,7 @@
       "VersionControl": 10787,
       "Base": "005552:norespawns-homeplate.esp",
       "Position": "1362.2045, 318.71863, 146.462",
-      "Rotation": "0, -0, 5.683186"
+      "Rotation": "0, 0, 5.683186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6687,7 +6681,7 @@
       "Base": "00556B:norespawns-homeplate.esp",
       "Scale": 0.56,
       "Position": "1357.0592, 278.12842, 146.462",
-      "Rotation": "0, -0, 3.060001"
+      "Rotation": "0, 0, 3.060001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6695,7 +6689,7 @@
       "VersionControl": 10787,
       "Base": "00557E:norespawns-homeplate.esp",
       "Position": "1358.6418, 246.8085, 123.462006",
-      "Rotation": "0, -0, 4.7000003"
+      "Rotation": "0, 0, 4.7000003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6703,7 +6697,7 @@
       "VersionControl": 10787,
       "Base": "005598:norespawns-homeplate.esp",
       "Position": "1357.059, 257.04843, 146.462",
-      "Rotation": "0, -0, 4.82"
+      "Rotation": "0, 0, 4.82"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6711,7 +6705,7 @@
       "VersionControl": 10787,
       "Base": "00559C:norespawns-homeplate.esp",
       "Position": "1366.2101, 251.92326, 148.10243",
-      "Rotation": "0, -0, 0.32000008"
+      "Rotation": "0, 0, 0.32000008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6719,7 +6713,7 @@
       "VersionControl": 10787,
       "Base": "005579:norespawns-homeplate.esp",
       "Position": "1361.7372, 288.48596, 169.462",
-      "Rotation": "0, -0, 4.663187"
+      "Rotation": "0, 0, 4.663187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6727,7 +6721,7 @@
       "VersionControl": 10787,
       "Base": "005562:norespawns-homeplate.esp",
       "Position": "1367.4073, 265.7647, 146.462",
-      "Rotation": "0, -0, 1.3199999"
+      "Rotation": "0, 0, 1.3199999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6735,7 +6729,7 @@
       "VersionControl": 10787,
       "Base": "005599:norespawns-homeplate.esp",
       "Position": "1370.4272, 247.2699, 147.58003",
-      "Rotation": "0, -0, 0.26"
+      "Rotation": "0, 0, 0.26"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6753,7 +6747,7 @@
       "Base": "006E86:norespawns-homeplate.esp",
       "Scale": 0.7,
       "Position": "1361.0509, 320.96567, 100.462006",
-      "Rotation": "0, -0, 6.223187"
+      "Rotation": "0, 0, 6.223187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6761,7 +6755,7 @@
       "VersionControl": 10787,
       "Base": "214007:Fallout4.esm",
       "Position": "1358.1525, 273.16272, 174.3185",
-      "Rotation": "0, -0, 0.22000003"
+      "Rotation": "0, 0, 0.22000003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6770,7 +6764,7 @@
       "Base": "006E8C:norespawns-homeplate.esp",
       "Scale": 0.93,
       "Position": "1366.9269, 261.6331, 169.462",
-      "Rotation": "0, -0, 2.44"
+      "Rotation": "0, 0, 2.44"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6779,7 +6773,7 @@
       "Base": "005553:norespawns-homeplate.esp",
       "Scale": 0.76,
       "Position": "1362.4634, 250.66853, 100.462006",
-      "Rotation": "0, -0, 1.3199995"
+      "Rotation": "0, 0, 1.3199995"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6802,7 +6796,7 @@
       "VersionControl": 10787,
       "Base": "0065F4:norespawns-homeplate.esp",
       "Position": "1345.4954, 324.64767, 100.462006",
-      "Rotation": "0, -0, 5.1231866"
+      "Rotation": "0, 0, 5.1231866"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6810,7 +6804,7 @@
       "VersionControl": 10787,
       "Base": "006E37:norespawns-homeplate.esp",
       "Position": "1355.3519, 257.47763, 72.462",
-      "Rotation": "0, -0, 1.5400003"
+      "Rotation": "0, 0, 1.5400003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6818,7 +6812,7 @@
       "VersionControl": 10787,
       "Base": "006E97:norespawns-homeplate.esp",
       "Position": "1362.9233, 264.17627, 74.59995",
-      "Rotation": "0, -0, 0.18000133"
+      "Rotation": "0, 0, 0.18000133"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6826,7 +6820,7 @@
       "VersionControl": 10787,
       "Base": "006E97:norespawns-homeplate.esp",
       "Position": "1354.1505, 261.50623, 74.59995",
-      "Rotation": "0, -0, 0.98000133"
+      "Rotation": "0, 0, 0.98000133"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6834,7 +6828,7 @@
       "VersionControl": 10787,
       "Base": "006E99:norespawns-homeplate.esp",
       "Position": "1361.9762, 250.38588, 74.867165",
-      "Rotation": "0, -0, 1.2"
+      "Rotation": "0, 0, 1.2"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6842,7 +6836,7 @@
       "VersionControl": 10787,
       "Base": "006E99:norespawns-homeplate.esp",
       "Position": "1360.9572, 256.85898, 74.867165",
-      "Rotation": "0, -0, 1.7000002"
+      "Rotation": "0, 0, 1.7000002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6850,7 +6844,7 @@
       "VersionControl": 10787,
       "Base": "006E99:norespawns-homeplate.esp",
       "Position": "1353.8402, 251.96779, 74.867165",
-      "Rotation": "0, -0, 2.9400003"
+      "Rotation": "0, 0, 2.9400003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6858,7 +6852,7 @@
       "VersionControl": 10787,
       "Base": "006E95:norespawns-homeplate.esp",
       "Position": "1360.0508, 253.76477, 78.74958",
-      "Rotation": "0, -0, 0.7000007"
+      "Rotation": "0, 0, 0.7000007"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6906,7 +6900,7 @@
       "VersionControl": 10787,
       "Base": "005555:norespawns-homeplate.esp",
       "Position": "1356.8147, 289.85477, 82.609825",
-      "Rotation": "0, -0, 1.5799999"
+      "Rotation": "0, 0, 1.5799999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6915,7 +6909,7 @@
       "Base": "006EA9:norespawns-homeplate.esp",
       "Scale": 0.72999996,
       "Position": "1351.7017, 254.42659, 198.69247",
-      "Rotation": "0, -0, 1.7200001"
+      "Rotation": "0, 0, 1.7200001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6924,7 +6918,7 @@
       "Base": "226433:Fallout4.esm",
       "Scale": 0.19,
       "Position": "1352.8235, 321.8345, 72.462006",
-      "Rotation": "0, -0, 2.1400003"
+      "Rotation": "0, 0, 2.1400003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6932,7 +6926,7 @@
       "VersionControl": 10787,
       "Base": "006E72:norespawns-homeplate.esp",
       "Position": "1759.9525, -223.44397, 185.05893",
-      "Rotation": "0, -0, 0.88000053"
+      "Rotation": "0, 0, 0.88000053"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6959,11 +6953,11 @@
         {
           "Unused": "0xC86C9A",
           "Position": "0.0008239746, 0.0037841797, 1.6766968",
-          "Rotation": "-0, -0, -3.127987E-07"
+          "Rotation": "0, 0, -3.127987E-07"
         }
       ],
       "Position": "1358.3475, 169.69737, 113.97839",
-      "Rotation": "0, -0, 1.74"
+      "Rotation": "0, 0, 1.74"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6988,7 +6982,7 @@
       "Base": "0ABFDA:Fallout4.esm",
       "Scale": 0.75,
       "Position": "1344.1456, 128.95749, 263.6475",
-      "Rotation": "0, -0, 1.3800008"
+      "Rotation": "0, 0, 1.3800008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -6997,7 +6991,7 @@
       "Base": "006EBA:norespawns-homeplate.esp",
       "Scale": 0.61,
       "Position": "1203.5293, -598.07935, 402.26352",
-      "Rotation": "0, -0, 5.943186"
+      "Rotation": "0, 0, 5.943186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7005,7 +6999,7 @@
       "VersionControl": 10787,
       "Base": "004E3C:Fallout4.esm",
       "Position": "1439.3175, -380.01938, 291.4777",
-      "Rotation": "0, -0, 4.4031878"
+      "Rotation": "0, 0, 4.4031878"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7035,7 +7029,7 @@
       "VersionControl": 10787,
       "Base": "006EC7:norespawns-homeplate.esp",
       "Position": "1648.7427, 155.34326, 143.9781",
-      "Rotation": "0, -0, 4.583187"
+      "Rotation": "0, 0, 4.583187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7043,7 +7037,7 @@
       "VersionControl": 10787,
       "Base": "1EBACE:Fallout4.esm",
       "Position": "1672.9778, 153.05452, 161.82018",
-      "Rotation": "0, -0, 5.823187"
+      "Rotation": "0, 0, 5.823187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7051,7 +7045,7 @@
       "VersionControl": 10787,
       "Base": "04CD6B:Fallout4.esm",
       "Position": "1355.0387, 396.15686, 64.46202",
-      "Rotation": "0, -0, 2.56"
+      "Rotation": "0, 0, 2.56"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7059,7 +7053,7 @@
       "VersionControl": 10787,
       "Base": "04CD6F:Fallout4.esm",
       "Position": "1650.2446, 183.65323, 66.97492",
-      "Rotation": "0, -0, 5.743186"
+      "Rotation": "0, 0, 5.743186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7067,7 +7061,7 @@
       "VersionControl": 10787,
       "Base": "006ED0:norespawns-homeplate.esp",
       "Position": "1669.086, 216.5763, 67.32099",
-      "Rotation": "0, -0, 0.8599999"
+      "Rotation": "0, 0, 0.8599999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7075,7 +7069,7 @@
       "VersionControl": 10787,
       "Base": "006ED2:norespawns-homeplate.esp",
       "Position": "1671.7456, 229.24202, 182.21223",
-      "Rotation": "0.7200001, -0, 0"
+      "Rotation": "0.7200001, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7108,7 +7102,7 @@
       "VersionControl": 10787,
       "Base": "214011:Fallout4.esm",
       "Position": "1692.8219, 467.702, 95.86564",
-      "Rotation": "0, -0, 3.1200008"
+      "Rotation": "0, 0, 3.1200008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7132,7 +7126,7 @@
       "Base": "1DFD69:Fallout4.esm",
       "Scale": 0.89,
       "Position": "1683.4738, 250.21503, 66.81628",
-      "Rotation": "0, -0, 3.4400008"
+      "Rotation": "0, 0, 3.4400008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7140,7 +7134,7 @@
       "VersionControl": 10787,
       "Base": "0065D2:norespawns-homeplate.esp",
       "Position": "1695.2998, 259.1418, 90.745224",
-      "Rotation": "-1.570796, -0, 0"
+      "Rotation": "-1.570796, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7148,7 +7142,7 @@
       "VersionControl": 10787,
       "Base": "0065D2:norespawns-homeplate.esp",
       "Position": "1689.1521, 235.63861, 90.745224",
-      "Rotation": "-1.570796, -0, 0"
+      "Rotation": "-1.570796, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7156,7 +7150,7 @@
       "VersionControl": 10787,
       "Base": "0065D2:norespawns-homeplate.esp",
       "Position": "1673.9265, 241.2384, 90.745224",
-      "Rotation": "-1.570796, -0, 0"
+      "Rotation": "-1.570796, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7181,7 +7175,7 @@
       "VersionControl": 10787,
       "Base": "240950:Fallout4.esm",
       "Position": "1719.4215, 292.83813, 193.6299",
-      "Rotation": "0, -0, 3.1600008"
+      "Rotation": "0, 0, 3.1600008"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7190,7 +7184,7 @@
       "Base": "24094E:Fallout4.esm",
       "Scale": 0.84,
       "Position": "1642.837, 1088.6082, 222.71451",
-      "Rotation": "0, -0, 2.6600003"
+      "Rotation": "0, 0, 2.6600003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7198,7 +7192,7 @@
       "VersionControl": 10787,
       "Base": "1C9D50:Fallout4.esm",
       "Position": "1707.2194, 488.97556, 70.02361",
-      "Rotation": "0, -0, 1.903187"
+      "Rotation": "0, 0, 1.903187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7206,7 +7200,7 @@
       "VersionControl": 10787,
       "Base": "05A686:Fallout4.esm",
       "Position": "1335.112, 379.9531, 199.0433",
-      "Rotation": "0, -0, 4.7200003"
+      "Rotation": "0, 0, 4.7200003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7214,7 +7208,7 @@
       "VersionControl": 10787,
       "Base": "006EEB:norespawns-homeplate.esp",
       "Position": "1724.8519, 73.39401, 238.31563",
-      "Rotation": "0, -0, 1.2199999"
+      "Rotation": "0, 0, 1.2199999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7222,7 +7216,7 @@
       "VersionControl": 10787,
       "Base": "1C9D63:Fallout4.esm",
       "Position": "1708.7416, 85.36273, 65.30668",
-      "Rotation": "0, -0, 0.98"
+      "Rotation": "0, 0, 0.98"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7230,7 +7224,7 @@
       "VersionControl": 10787,
       "Base": "004E3C:Fallout4.esm",
       "Position": "1654.7434, -137.38779, 428.43228",
-      "Rotation": "0, -0, 1.4400035"
+      "Rotation": "0, 0, 1.4400035"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7261,7 +7255,7 @@
       "Base": "0C573D:Fallout4.esm",
       "Scale": 0.85999995,
       "Position": "1481.5386, -133.70206, 426.9968",
-      "Rotation": "0, -0, 1.2400011"
+      "Rotation": "0, 0, 1.2400011"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7270,7 +7264,7 @@
       "Base": "0C5747:Fallout4.esm",
       "Scale": 0.82,
       "Position": "1539.7793, -157.16107, 426.99677",
-      "Rotation": "0, -0, 5.9831862"
+      "Rotation": "0, 0, 5.9831862"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7279,7 +7273,7 @@
       "Base": "0C5746:Fallout4.esm",
       "Scale": 0.88,
       "Position": "1505.8093, -208.60847, 426.9968",
-      "Rotation": "0, -0, 1.2800003"
+      "Rotation": "0, 0, 1.2800003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7287,7 +7281,7 @@
       "VersionControl": 10787,
       "Base": "0B6E0C:Fallout4.esm",
       "Position": "1486.8749, -136.53015, 427.8568",
-      "Rotation": "0, -0, 5.9231863"
+      "Rotation": "0, 0, 5.9231863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7313,7 +7307,7 @@
       "VersionControl": 10787,
       "Base": "02F3BF:Fallout4.esm",
       "Position": "1428.9535, -171.72932, 511.2656",
-      "Rotation": "0, -0, 1.2600002"
+      "Rotation": "0, 0, 1.2600002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7322,7 +7316,7 @@
       "Base": "0E0B84:Fallout4.esm",
       "Scale": 0.69,
       "Position": "1465.0039, -151.04982, 435.70193",
-      "Rotation": "0, -0, 1.2600017"
+      "Rotation": "0, 0, 1.2600017"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7349,7 +7343,7 @@
       "Base": "0E0B85:Fallout4.esm",
       "Scale": 0.64,
       "Position": "1485.7479, -227.40112, 433.81052",
-      "Rotation": "0, -0, 5.94319"
+      "Rotation": "0, 0, 5.94319"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7367,7 +7361,7 @@
       "Base": "0E0B87:Fallout4.esm",
       "Scale": 0.65,
       "Position": "1491.3313, -227.64575, 435.05496",
-      "Rotation": "0, -0, 1.2600013"
+      "Rotation": "0, 0, 1.2600013"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7375,7 +7369,7 @@
       "VersionControl": 10787,
       "Base": "0211F6:Fallout4.esm",
       "Position": "1658.8406, 996.5662, 94.42135",
-      "Rotation": "0, -0, 5.783186"
+      "Rotation": "0, 0, 5.783186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7383,7 +7377,7 @@
       "VersionControl": 10787,
       "Base": "0B30B9:Fallout4.esm",
       "Position": "1495.008, -231.46982, 427.87677",
-      "Rotation": "0, -0, 5.983186"
+      "Rotation": "0, 0, 5.983186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7396,7 +7390,7 @@
         }
       ],
       "Position": "1481.5524, -239.69301, 470.56427",
-      "Rotation": "0, -0, 0.7399999"
+      "Rotation": "0, 0, 0.7399999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7433,7 +7427,7 @@
       "Base": "0E0B84:Fallout4.esm",
       "Scale": 0.59,
       "Position": "1583.5966, -278.8639, 434.47797",
-      "Rotation": "0, -0, 2.8400044"
+      "Rotation": "0, 0, 2.8400044"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7441,7 +7435,7 @@
       "VersionControl": 10787,
       "Base": "050AB5:Fallout4.esm",
       "Position": "1426.4587, -154.4964, 475.33374",
-      "Rotation": "0, -0, 4.4231873"
+      "Rotation": "0, 0, 4.4231873"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7449,7 +7443,7 @@
       "VersionControl": 10787,
       "Base": "09192C:Fallout4.esm",
       "Position": "1570.8004, -56.89269, 508.2284",
-      "Rotation": "0, -0, 5.923186"
+      "Rotation": "0, 0, 5.923186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7465,7 +7459,7 @@
       "Base": "017C8C:Fallout4.esm",
       "Scale": 0.77,
       "Position": "1569.121, -239.65929, 509.2102",
-      "Rotation": "0, -0, 2.840001"
+      "Rotation": "0, 0, 2.840001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7473,7 +7467,7 @@
       "VersionControl": 10787,
       "Base": "1EC574:Fallout4.esm",
       "Position": "1516.3362, -228.0271, 470.56427",
-      "Rotation": "0, -0, 5.843186"
+      "Rotation": "0, 0, 5.843186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7490,7 +7484,7 @@
       "Base": "24094C:Fallout4.esm",
       "Scale": 0.75,
       "Position": "1454.6927, -247.80638, 552.98157",
-      "Rotation": "0, -0, 5.983186"
+      "Rotation": "0, 0, 5.983186"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7498,7 +7492,7 @@
       "VersionControl": 10787,
       "Base": "1A62BE:Fallout4.esm",
       "Position": "1432.3257, -173.79126, 535.14716",
-      "Rotation": "0, -0, 4.4031887"
+      "Rotation": "0, 0, 4.4031887"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7506,7 +7500,7 @@
       "VersionControl": 10787,
       "Base": "006F2A:norespawns-homeplate.esp",
       "Position": "1468.695, -113.91613, 493.3568",
-      "Rotation": "0, -0, 2.72"
+      "Rotation": "0, 0, 2.72"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7514,7 +7508,7 @@
       "VersionControl": 10787,
       "Base": "249924:Fallout4.esm",
       "Position": "1499.6208, -229.74922, 471.387",
-      "Rotation": "-1.5707959, -0, 0"
+      "Rotation": "-1.5707959, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7522,7 +7516,7 @@
       "VersionControl": 10787,
       "Base": "006F30:norespawns-homeplate.esp",
       "Position": "1400.1608, -317.70444, 308.2459",
-      "Rotation": "0, -0, 1.3000002"
+      "Rotation": "0, 0, 1.3000002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7530,7 +7524,7 @@
       "VersionControl": 10787,
       "Base": "00557A:norespawns-homeplate.esp",
       "Position": "1393.8989, -368.92502, 365.32733",
-      "Rotation": "0, -0, 3.160002"
+      "Rotation": "0, 0, 3.160002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7546,7 +7540,7 @@
       "VersionControl": 10787,
       "Base": "005580:norespawns-homeplate.esp",
       "Position": "1395.2471, -357.0056, 365.398",
-      "Rotation": "0, -0, 0.90000004"
+      "Rotation": "0, 0, 0.90000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7554,7 +7548,7 @@
       "VersionControl": 10787,
       "Base": "006F39:norespawns-homeplate.esp",
       "Position": "1530.1937, -72.59951, 420.0592",
-      "Rotation": "0, -0, 5.9231863"
+      "Rotation": "0, 0, 5.9231863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7569,7 +7563,7 @@
       ],
       "Scale": 0.98999995,
       "Position": "983.46606, -278.6425, 78.04398",
-      "Rotation": "0, -0, 5.9231863"
+      "Rotation": "0, 0, 5.9231863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7577,7 +7571,7 @@
       "VersionControl": 10787,
       "Base": "006F3C:norespawns-homeplate.esp",
       "Position": "974.1618, -422.75204, 66.27002",
-      "Rotation": "0, -0, 4.343188"
+      "Rotation": "0, 0, 4.343188"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7585,7 +7579,7 @@
       "VersionControl": 10787,
       "Base": "1A4AA6:Fallout4.esm",
       "Position": "974.93066, -422.26068, 66.24618",
-      "Rotation": "0, -0, 4.3399997"
+      "Rotation": "0, 0, 4.3399997"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7593,7 +7587,7 @@
       "VersionControl": 10787,
       "Base": "006F49:norespawns-homeplate.esp",
       "Position": "1353.368, 358.92926, 64.462",
-      "Rotation": "0, -0, 4.679996"
+      "Rotation": "0, 0, 4.679996"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7601,7 +7595,7 @@
       "VersionControl": 10787,
       "Base": "006F4C:norespawns-homeplate.esp",
       "Position": "1696.8805, 42.952538, 65.32098",
-      "Rotation": "0, -0, 1.3599979"
+      "Rotation": "0, 0, 1.3599979"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7609,7 +7603,7 @@
       "VersionControl": 10787,
       "Base": "006F4C:norespawns-homeplate.esp",
       "Position": "1212.1199, -610.75195, 67.257065",
-      "Rotation": "0, -0, 2.799998"
+      "Rotation": "0, 0, 2.799998"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7625,7 +7619,7 @@
       "VersionControl": 10787,
       "Base": "005593:norespawns-homeplate.esp",
       "Position": "1027.4016, -616.96045, 67.257065",
-      "Rotation": "0, -0, 0.74"
+      "Rotation": "0, 0, 0.74"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7641,7 +7635,7 @@
       "VersionControl": 10787,
       "Base": "00554A:norespawns-homeplate.esp",
       "Position": "1274.6505, -579.44476, 115.33959",
-      "Rotation": "0, -0, 3.16319"
+      "Rotation": "0, 0, 3.16319"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7707,11 +7701,11 @@
         {
           "Unused": "0xE1C369",
           "Position": "0.00083881605, 0.0037002559, 1.6766958",
-          "Rotation": "-0, -0, 1.7477528E-07"
+          "Rotation": "0, 0, 1.7477528E-07"
         }
       ],
       "Position": "1294.517, -590.27386, 114.121925",
-      "Rotation": "0, -0, 6.183183"
+      "Rotation": "0, 0, 6.183183"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7719,7 +7713,7 @@
       "VersionControl": 10787,
       "Base": "1A6E57:Fallout4.esm",
       "Position": "1508.5034, -492.1717, 66.2524",
-      "Rotation": "0, -0, 5.9031863"
+      "Rotation": "0, 0, 5.9031863"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7735,7 +7729,7 @@
       "VersionControl": 10787,
       "Base": "005576:norespawns-homeplate.esp",
       "Position": "1506.7599, -509.34122, 114.334915",
-      "Rotation": "0, -0, 5.51318"
+      "Rotation": "0, 0, 5.51318"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7743,7 +7737,7 @@
       "VersionControl": 10787,
       "Base": "0065BA:norespawns-homeplate.esp",
       "Position": "1397.4402, -412.9367, 96.492905",
-      "Rotation": "0, -0, 4.683187"
+      "Rotation": "0, 0, 4.683187"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7760,7 +7754,7 @@
       "VersionControl": 10787,
       "Base": "005562:norespawns-homeplate.esp",
       "Position": "1385.5729, -415.32864, 98.25238",
-      "Rotation": "0, -0, 0.63"
+      "Rotation": "0, 0, 0.63"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7784,7 +7778,7 @@
       "VersionControl": 10787,
       "Base": "0055A0:norespawns-homeplate.esp",
       "Position": "1302.417, -435.97055, 98.25238",
-      "Rotation": "0, -0, 3.783175"
+      "Rotation": "0, 0, 3.783175"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7792,7 +7786,7 @@
       "VersionControl": 10787,
       "Base": "005580:norespawns-homeplate.esp",
       "Position": "1305.3986, -443.7048, 98.252365",
-      "Rotation": "0, -0, 5.453182"
+      "Rotation": "0, 0, 5.453182"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7800,7 +7794,7 @@
       "VersionControl": 10787,
       "Base": "0ABFD9:Fallout4.esm",
       "Position": "1783.9314, -375.59363, 285.7558",
-      "Rotation": "0, -0, 5.2200003"
+      "Rotation": "0, 0, 5.2200003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7808,7 +7802,7 @@
       "VersionControl": 10787,
       "Base": "06B04F:Fallout4.esm",
       "Position": "1344.0609, -433.82855, 98.45184",
-      "Rotation": "0, -0, 2.6799967"
+      "Rotation": "0, 0, 2.6799967"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7816,7 +7810,7 @@
       "VersionControl": 10787,
       "Base": "22CC0E:Fallout4.esm",
       "Position": "1756.619, -373.65393, 64.10967",
-      "Rotation": "0, -0, 1.0299956"
+      "Rotation": "0, 0, 1.0299956"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7824,7 +7818,7 @@
       "VersionControl": 10787,
       "Base": "120167:Fallout4.esm",
       "Position": "1053.988, -296.49432, 373.7026",
-      "Rotation": "0, -0, 4.5031815"
+      "Rotation": "0, 0, 4.5031815"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7832,7 +7826,7 @@
       "VersionControl": 10787,
       "Base": "129DE5:Fallout4.esm",
       "Position": "1074.6084, -328.83185, 373.7026",
-      "Rotation": "0, -0, 4.3631787"
+      "Rotation": "0, 0, 4.3631787"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7840,7 +7834,7 @@
       "VersionControl": 10787,
       "Base": "182989:Fallout4.esm",
       "Position": "1080.0044, -336.31906, 383.9695",
-      "Rotation": "0, -0, 1.0400001"
+      "Rotation": "0, 0, 1.0400001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7848,7 +7842,7 @@
       "VersionControl": 10787,
       "Base": "182989:Fallout4.esm",
       "Position": "1074.0508, -320.43628, 383.9695",
-      "Rotation": "0, -0, 5.6531816"
+      "Rotation": "0, 0, 5.6531816"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7857,7 +7851,7 @@
       "Base": "00556B:norespawns-homeplate.esp",
       "Scale": 0.78,
       "Position": "1073.5092, -286.49548, 405.7026",
-      "Rotation": "0, -0, 4.39"
+      "Rotation": "0, 0, 4.39"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7872,7 +7866,7 @@
       "VersionControl": 10787,
       "Base": "005598:norespawns-homeplate.esp",
       "Position": "1083.3324, -331.6796, 405.7026",
-      "Rotation": "0, -0, 4.7700005"
+      "Rotation": "0, 0, 4.7700005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7880,7 +7874,7 @@
       "VersionControl": 10787,
       "Base": "00559B:norespawns-homeplate.esp",
       "Position": "1077.8793, -314.31342, 405.7026",
-      "Rotation": "0, -0, 2.37"
+      "Rotation": "0, 0, 2.37"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7888,7 +7882,7 @@
       "VersionControl": 10787,
       "Base": "00559C:norespawns-homeplate.esp",
       "Position": "1074.5802, -305.60327, 406.5407",
-      "Rotation": "0, -0, 1.9300001"
+      "Rotation": "0, 0, 1.9300001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7903,7 +7897,7 @@
       "VersionControl": 10787,
       "Base": "0065D2:norespawns-homeplate.esp",
       "Position": "1067.1897, -330.8553, 461.7443",
-      "Rotation": "-1.570796, -0, 0"
+      "Rotation": "-1.570796, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7911,7 +7905,7 @@
       "VersionControl": 10787,
       "Base": "0065D2:norespawns-homeplate.esp",
       "Position": "1082.2781, -326.18234, 461.7443",
-      "Rotation": "-1.570796, -0, 0"
+      "Rotation": "-1.570796, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7919,7 +7913,7 @@
       "VersionControl": 10787,
       "Base": "005553:norespawns-homeplate.esp",
       "Position": "1702.3246, 594.1427, 164.65652",
-      "Rotation": "0, -0, 1.5000002"
+      "Rotation": "0, 0, 1.5000002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7927,7 +7921,7 @@
       "VersionControl": 10787,
       "Base": "006E86:norespawns-homeplate.esp",
       "Position": "1678.3875, 606.9981, 162.57185",
-      "Rotation": "0, -0, 3.04"
+      "Rotation": "0, 0, 3.04"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7936,7 +7930,7 @@
       "Base": "006E86:norespawns-homeplate.esp",
       "Scale": 0.56,
       "Position": "1678.6447, 582.89905, 163.01826",
-      "Rotation": "0, -0, 4.8799996"
+      "Rotation": "0, 0, 4.8799996"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7957,7 +7951,7 @@
       "VersionControl": 10787,
       "Base": "00554F:norespawns-homeplate.esp",
       "Position": "1675.3715, 569.89984, 163.35732",
-      "Rotation": "0, -0, 0.74999946"
+      "Rotation": "0, 0, 0.74999946"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7965,7 +7959,7 @@
       "VersionControl": 10787,
       "Base": "01F43F:Fallout4.esm",
       "Position": "1655.3206, -449.0053, 64.10967",
-      "Rotation": "0, -0, 1.1899995"
+      "Rotation": "0, 0, 1.1899995"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7974,7 +7968,7 @@
       "Base": "0C9A83:Fallout4.esm",
       "Scale": 0.65999997,
       "Position": "1688.9856, -440.2967, 137.2483",
-      "Rotation": "0, -0, 2.7068129"
+      "Rotation": "0, 0, 2.7068129"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -7992,7 +7986,7 @@
       "Base": "0C9A84:Fallout4.esm",
       "Scale": 0.75,
       "Position": "1646.4365, -459.52716, 137.80461",
-      "Rotation": "0, -0, 2.7400014"
+      "Rotation": "0, 0, 2.7400014"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8018,7 +8012,7 @@
       "VersionControl": 10787,
       "Base": "006F62:norespawns-homeplate.esp",
       "Position": "1679.3861, -438.07437, 156.10968",
-      "Rotation": "0, -0, 5.88318"
+      "Rotation": "0, 0, 5.88318"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8026,7 +8020,7 @@
       "VersionControl": 10787,
       "Base": "006E68:norespawns-homeplate.esp",
       "Position": "1680.2053, -440.096, 158.98885",
-      "Rotation": "0, -0, 5.843181"
+      "Rotation": "0, 0, 5.843181"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8037,12 +8031,12 @@
         {
           "Unused": "0x38322E",
           "Position": "0, 0, 1.5258789E-05",
-          "Rotation": "-0, -0, -5.3622625E-07"
+          "Rotation": "0, 0, -5.3622625E-07"
         }
       ],
       "Scale": 0.78,
       "Position": "1680.7563, -436.0103, 165.21931",
-      "Rotation": "0, -0, 2.0199986"
+      "Rotation": "0, 0, 2.0199986"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8050,7 +8044,7 @@
       "VersionControl": 10787,
       "Base": "04CD6B:Fallout4.esm",
       "Position": "1704.0897, -403.69327, 64.10969",
-      "Rotation": "0, -0, 2.429998"
+      "Rotation": "0, 0, 2.429998"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8059,7 +8053,7 @@
       "Base": "005583:norespawns-homeplate.esp",
       "Scale": 0.85999995,
       "Position": "1656.2604, -440.54428, 156.10968",
-      "Rotation": "0, -0, 2.733177"
+      "Rotation": "0, 0, 2.733177"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8068,7 +8062,7 @@
       "Base": "065646:Fallout4.esm",
       "Scale": 0.08,
       "Position": "1636.859, -454.68076, 156.10968",
-      "Rotation": "0, -0, 6.1631837"
+      "Rotation": "0, 0, 6.1631837"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8084,7 +8078,7 @@
       "VersionControl": 10787,
       "Base": "00554B:norespawns-homeplate.esp",
       "Position": "1049.3599, 858.11383, 113.4308",
-      "Rotation": "1.6800001, -0, 0"
+      "Rotation": "1.6800001, 0, 0"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8107,7 +8101,7 @@
       "VersionControl": 10787,
       "Base": "006E37:norespawns-homeplate.esp",
       "Position": "1629.2185, -459.6491, 100.10967",
-      "Rotation": "0, -0, 5.9331822"
+      "Rotation": "0, 0, 5.9331822"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8164,7 +8158,7 @@
       "VersionControl": 10787,
       "Base": "0065EB:norespawns-homeplate.esp",
       "Position": "1669.4476, -448.7328, 100.10967",
-      "Rotation": "0, -0, 3.5200005"
+      "Rotation": "0, 0, 3.5200005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8180,7 +8174,7 @@
       "Base": "006FCF:norespawns-homeplate.esp",
       "Scale": 0.81,
       "Position": "1686.5914, -423.56384, 109.23097",
-      "Rotation": "0, -0, 2.5699997"
+      "Rotation": "0, 0, 2.5699997"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8205,7 +8199,7 @@
       "VersionControl": 10787,
       "Base": "006FD6:norespawns-homeplate.esp",
       "Position": "1684.6996, 1007.55664, 207.25598",
-      "Rotation": "0, -0, 1.0899975"
+      "Rotation": "0, 0, 1.0899975"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8223,7 +8217,7 @@
       "Base": "08C18C:Fallout4.esm",
       "Scale": 0.62,
       "Position": "1685.1881, -435.11288, 72.10967",
-      "Rotation": "0, -0, 1.2300017"
+      "Rotation": "0, 0, 1.2300017"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8232,7 +8226,7 @@
       "Base": "0FD396:Fallout4.esm",
       "Scale": 0.72999996,
       "Position": "1624.9385, -463.20514, 72.10967",
-      "Rotation": "0, -0, 2.7699978"
+      "Rotation": "0, 0, 2.7699978"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8261,7 +8255,7 @@
       "Base": "00777A:norespawns-homeplate.esp",
       "Scale": 0.94,
       "Position": "1188.0308, -450.46667, 308.885",
-      "Rotation": "0, -0, 4.389995"
+      "Rotation": "0, 0, 4.389995"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8270,7 +8264,7 @@
       "Base": "00777A:norespawns-homeplate.esp",
       "Scale": 0.71,
       "Position": "1361.2948, 283.91092, 100.462006",
-      "Rotation": "0, -0, 1.4899979"
+      "Rotation": "0, 0, 1.4899979"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8278,7 +8272,7 @@
       "VersionControl": 10788,
       "Base": "00777A:norespawns-homeplate.esp",
       "Position": "1710.7971, 701.2176, 121.35937",
-      "Rotation": "0, -0, 1.5799993"
+      "Rotation": "0, 0, 1.5799993"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8286,7 +8280,7 @@
       "VersionControl": 10788,
       "Base": "00777E:norespawns-homeplate.esp",
       "Position": "1652.9666, 1005.5636, 131.92134",
-      "Rotation": "0, -0, 1.01"
+      "Rotation": "0, 0, 1.01"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8294,7 +8288,7 @@
       "VersionControl": 10788,
       "Base": "00777E:norespawns-homeplate.esp",
       "Position": "1663.8873, 987.8514, 131.7678",
-      "Rotation": "0, -0, 1.1099987"
+      "Rotation": "0, 0, 1.1099987"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8302,7 +8296,7 @@
       "VersionControl": 10788,
       "Base": "00777E:norespawns-homeplate.esp",
       "Position": "1086.0605, -356.0771, 373.7026",
-      "Rotation": "0, -0, 1.1899966"
+      "Rotation": "0, 0, 1.1899966"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8310,7 +8304,7 @@
       "VersionControl": 10788,
       "Base": "006F37:norespawns-homeplate.esp",
       "Position": "1130.1947, -394.8264, 309.724",
-      "Rotation": "0, -0, 2.7668078"
+      "Rotation": "0, 0, 2.7668078"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8319,7 +8313,7 @@
       "Base": "006F37:norespawns-homeplate.esp",
       "Scale": 0.42,
       "Position": "1652.9912, -445.52274, 72.109665",
-      "Rotation": "0, -0, 2.743179"
+      "Rotation": "0, 0, 2.743179"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8328,7 +8322,7 @@
       "Base": "007785:norespawns-homeplate.esp",
       "Scale": 0.01,
       "Position": "1683.2208, 355.09753, 64.462",
-      "Rotation": "0, -0, 1.5400001"
+      "Rotation": "0, 0, 1.5400001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8336,7 +8330,7 @@
       "VersionControl": 10788,
       "Base": "007785:norespawns-homeplate.esp",
       "Position": "1688.6156, 366.0784, 64.462",
-      "Rotation": "0, -0, 1.5399985"
+      "Rotation": "0, 0, 1.5399985"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8344,7 +8338,7 @@
       "VersionControl": 10788,
       "Base": "007788:norespawns-homeplate.esp",
       "Position": "1388.0758, -316.955, 308.91776",
-      "Rotation": "0, -0, 1.2399983"
+      "Rotation": "0, 0, 1.2399983"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8353,7 +8347,7 @@
       "Base": "00778A:norespawns-homeplate.esp",
       "Scale": 0.5,
       "Position": "1172.7903, -607.41675, 372.885",
-      "Rotation": "0, -0, 2.7999973"
+      "Rotation": "0, 0, 2.7999973"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8362,7 +8356,7 @@
       "Base": "00778C:norespawns-homeplate.esp",
       "Scale": 0.93,
       "Position": "1077.6117, -319.543, 341.67136",
-      "Rotation": "0, -0, 1.179996"
+      "Rotation": "0, 0, 1.179996"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8370,7 +8364,7 @@
       "VersionControl": 10788,
       "Base": "00778C:norespawns-homeplate.esp",
       "Position": "1681.0149, 578.5095, 129.1189",
-      "Rotation": "0, -0, 1.5000001"
+      "Rotation": "0, 0, 1.5000001"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8378,7 +8372,7 @@
       "VersionControl": 10788,
       "Base": "00778F:norespawns-homeplate.esp",
       "Position": "1198.5112, -522.6587, 308.24277",
-      "Rotation": "0, -0, 4.319999"
+      "Rotation": "0, 0, 4.319999"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8386,7 +8380,7 @@
       "VersionControl": 10788,
       "Base": "007791:norespawns-homeplate.esp",
       "Position": "1283.5969, -583.71814, 385.33716",
-      "Rotation": "0, -0, 5.893178"
+      "Rotation": "0, 0, 5.893178"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8394,7 +8388,7 @@
       "VersionControl": 10788,
       "Base": "007791:norespawns-homeplate.esp",
       "Position": "963.37115, 1030.8455, 185.44019",
-      "Rotation": "0, -0, 2.6099982"
+      "Rotation": "0, 0, 2.6099982"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8402,7 +8396,7 @@
       "VersionControl": 10788,
       "Base": "007796:norespawns-homeplate.esp",
       "Position": "985.5186, 885.1817, 120.33696",
-      "Rotation": "0, -0, 1.0099987"
+      "Rotation": "0, 0, 1.0099987"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8410,7 +8404,7 @@
       "VersionControl": 10788,
       "Base": "007798:norespawns-homeplate.esp",
       "Position": "1581.371, 1138.8435, 64.462",
-      "Rotation": "0, -0, 2.74"
+      "Rotation": "0, 0, 2.74"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8418,7 +8412,7 @@
       "VersionControl": 10788,
       "Base": "00779A:norespawns-homeplate.esp",
       "Position": "1682.7117, 576.08203, 197.92606",
-      "Rotation": "0, -0, 3.12"
+      "Rotation": "0, 0, 3.12"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8426,7 +8420,7 @@
       "VersionControl": 10788,
       "Base": "00779C:norespawns-homeplate.esp",
       "Position": "1627.6047, 1082.5139, 107.26824",
-      "Rotation": "0, -0, 5.7031813"
+      "Rotation": "0, 0, 5.7031813"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8434,7 +8428,7 @@
       "VersionControl": 10788,
       "Base": "00779E:norespawns-homeplate.esp",
       "Position": "1500.0669, 1274.5946, 64.462",
-      "Rotation": "0, -0, 2.1099992"
+      "Rotation": "0, 0, 2.1099992"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8442,7 +8436,7 @@
       "VersionControl": 10788,
       "Base": "0077A1:norespawns-homeplate.esp",
       "Position": "1666.0837, 126.856544, 67.32101",
-      "Rotation": "0, -0, 1.3000002"
+      "Rotation": "0, 0, 1.3000002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8450,7 +8444,7 @@
       "VersionControl": 10788,
       "Base": "0077A3:norespawns-homeplate.esp",
       "Position": "1686.7411, 576.7163, 64.462",
-      "Rotation": "0, -0, 1.5999991"
+      "Rotation": "0, 0, 1.5999991"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8458,7 +8452,7 @@
       "VersionControl": 10788,
       "Base": "0077A5:norespawns-homeplate.esp",
       "Position": "1104.241, 1070.5507, 64.71199",
-      "Rotation": "0, -0, 5.763178"
+      "Rotation": "0, 0, 5.763178"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8466,7 +8460,7 @@
       "VersionControl": 10788,
       "Base": "0077A7:norespawns-homeplate.esp",
       "Position": "1085.6998, 1101.9484, 199.08794",
-      "Rotation": "0, -0, 5.7531805"
+      "Rotation": "0, 0, 5.7531805"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8474,7 +8468,7 @@
       "VersionControl": 10788,
       "Base": "0077A9:norespawns-homeplate.esp",
       "Position": "1109.5491, 1088.682, 172.95227",
-      "Rotation": "0, -0, 2.5999942"
+      "Rotation": "0, 0, 2.5999942"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8482,7 +8476,7 @@
       "VersionControl": 10788,
       "Base": "007F44:norespawns-homeplate.esp",
       "Position": "1165.6049, -499.6785, 309.24658",
-      "Rotation": "0, -0, 2.783183"
+      "Rotation": "0, 0, 2.783183"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8490,7 +8484,7 @@
       "VersionControl": 10788,
       "Base": "007F46:norespawns-homeplate.esp",
       "Position": "1664.599, 96.36047, 144.41339",
-      "Rotation": "0, -0, 1.8200003"
+      "Rotation": "0, 0, 1.8200003"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8498,7 +8492,7 @@
       "VersionControl": 10788,
       "Base": "007F46:norespawns-homeplate.esp",
       "Position": "1077.6249, -295.02213, 373.7026",
-      "Rotation": "0, -0, 4.4499974"
+      "Rotation": "0, 0, 4.4499974"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8514,7 +8508,7 @@
       "VersionControl": 10788,
       "Base": "0CD2A9:Fallout4.esm",
       "Position": "1087.7708, 799.778, 64.71199",
-      "Rotation": "0, -0, 1.2899971"
+      "Rotation": "0, 0, 1.2899971"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8522,7 +8516,7 @@
       "VersionControl": 10788,
       "Base": "0211F5:Fallout4.esm",
       "Position": "1733.4418, -293.70303, 425.66107",
-      "Rotation": "0, -0, 6.1031814"
+      "Rotation": "0, 0, 6.1031814"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8530,7 +8524,7 @@
       "VersionControl": 10788,
       "Base": "00555F:norespawns-homeplate.esp",
       "Position": "1725.2152, -239.38506, 426.36102",
-      "Rotation": "0, -0, 6.1631837"
+      "Rotation": "0, 0, 6.1631837"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8538,7 +8532,7 @@
       "VersionControl": 10788,
       "Base": "00555E:norespawns-homeplate.esp",
       "Position": "1738.8413, -291.72482, 475.91107",
-      "Rotation": "0, -0, 0.85999936"
+      "Rotation": "0, 0, 0.85999936"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8546,7 +8540,7 @@
       "VersionControl": 10788,
       "Base": "00555E:norespawns-homeplate.esp",
       "Position": "1743.6268, -336.99344, 426.36102",
-      "Rotation": "0, -0, 1.1099994"
+      "Rotation": "0, 0, 1.1099994"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8554,7 +8548,7 @@
       "VersionControl": 10788,
       "Base": "1C9D5F:Fallout4.esm",
       "Position": "1752.8783, -267.95102, 456.79587",
-      "Rotation": "0, -0, 1.3499936"
+      "Rotation": "0, 0, 1.3499936"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8562,7 +8556,7 @@
       "VersionControl": 10788,
       "Base": "1E46C1:Fallout4.esm",
       "Position": "1247.8892, 454.66895, 76.5153",
-      "Rotation": "0, -0, 1.4999982"
+      "Rotation": "0, 0, 1.4999982"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8570,7 +8564,7 @@
       "VersionControl": 10788,
       "Base": "007796:norespawns-homeplate.esp",
       "Position": "1687.2959, 115.38884, 160.64331",
-      "Rotation": "0, -0, 4.21"
+      "Rotation": "0, 0, 4.21"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8578,7 +8572,7 @@
       "VersionControl": 10788,
       "Base": "005580:norespawns-homeplate.esp",
       "Position": "1683.3956, 119.28092, 175.09691",
-      "Rotation": "0, -0, 1.1400002"
+      "Rotation": "0, 0, 1.1400002"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8586,7 +8580,7 @@
       "VersionControl": 10788,
       "Base": "005573:norespawns-homeplate.esp",
       "Position": "1664.6766, 110.77377, 144.52582",
-      "Rotation": "0, -0, 0.36000004"
+      "Rotation": "0, 0, 0.36000004"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8594,7 +8588,7 @@
       "VersionControl": 10788,
       "Base": "007F5E:norespawns-homeplate.esp",
       "Position": "1659.4878, 118.5087, 143.9272",
-      "Rotation": "0, -0, 3.5100005"
+      "Rotation": "0, 0, 3.5100005"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8602,7 +8596,7 @@
       "VersionControl": 10788,
       "Base": "0055A0:norespawns-homeplate.esp",
       "Position": "1659.3641, 130.18294, 144.33305",
-      "Rotation": "0, -0, 0.31999627"
+      "Rotation": "0, 0, 0.31999627"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8610,7 +8604,7 @@
       "VersionControl": 10788,
       "Base": "006E0E:norespawns-homeplate.esp",
       "Position": "1654.0522, 140.1616, 142.56229",
-      "Rotation": "0, -0, 0.08999955"
+      "Rotation": "0, 0, 0.08999955"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -8618,7 +8612,7 @@
       "VersionControl": 10788,
       "Base": "008703:norespawns-homeplate.esp",
       "Position": "1529.6372, -70.20473, 533.56085",
-      "Rotation": "0, -0, -0.36000368"
+      "Rotation": "0, 0, -0.36000368"
     }
   ],
   "MajorFlags": [
